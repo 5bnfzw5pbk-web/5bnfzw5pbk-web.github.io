@@ -28,6 +28,7 @@ nav{flex-wrap:wrap}
 .ranklist{list-style:none;padding:0;margin:14px 0}.ranklist li{display:flex;gap:10px;padding:10px 6px;border-bottom:1px solid #26352d}.ranklist li.me{background:#2a210a;border-radius:8px}.ranklist .nm{flex:1;min-width:0;overflow-wrap:anywhere}.ranklist b{color:var(--gold);font-variant-numeric:tabular-nums}
 @media(max-width:480px){nav button{flex:1 1 40%}}
 @media(max-width:390px){.app{padding:8px}.card{padding:12px}header{padding:10px}.brand{letter-spacing:.04em}.reset{padding:9px}}
+.worldmap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}.worldtile{min-height:54px;display:grid;place-items:center;text-align:center;border:1px solid #31413b;border-radius:8px;background:#07100b;font-size:11px;padding:4px}.worldtile.current{border:2px solid #ffe57b;background:#30240b;box-shadow:0 0 12px #d4af3755}.worldtile.dest{border-color:#66d9ff;color:#a8eaff}.worldtile small{font-size:9px}.worldtile.visited{background:#123d2b}
 .egggrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.eggcard{border:1px solid var(--line);border-radius:12px;padding:10px;background:#07100b;text-align:center}.eggcard.dg{border-color:#7a2a2a}.eggcard .ic{font-size:36px}.eggcard b{display:block;color:var(--gold);font-size:14px}.eggcard .odds{font-size:11px;color:#a8b4aa;line-height:1.6;margin:6px 0;text-align:left}.eggcard button{width:100%}
 .hatch{min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;margin:12px 0;padding:10px;border:1px dashed #52645a;border-radius:12px;text-align:center;font-size:13px}.egg{font-size:64px;animation:wob .4s infinite alternate}@keyframes wob{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}.pop{animation:pop .5s}@keyframes pop{from{transform:scale(.2);opacity:0}}
 .area{border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}.area h3{display:flex;justify-content:space-between;margin:0 0 10px;font-size:14px;color:#e5c65c}.house{background:#21170d;border-color:#7a5a30}.house::before{content:'';display:block;height:12px;margin:-12px -12px 10px;border-radius:13px 13px 0 0;background:repeating-linear-gradient(90deg,#8b3a2a 0 18px,#a04a38 18px 36px)}.garden{background:#0d2417;border-color:#2f6a3f}.slots{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;min-height:48px}.slot{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;font-size:11px}.slot b{color:var(--gold);font-size:13px}.slot svg{display:block}.garden .slot svg{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}.mv{display:flex;gap:4px}.mv button{padding:5px 7px;font-size:11px}.pack{max-height:300px;overflow-y:auto}.prow{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #26352d;font-size:12px}.prow .nm{flex:1;min-width:0}.ranktabs button{flex:1}.ranktabs button.on{background:var(--gold);color:#15130b;border-color:var(--gold)}.ranklist .spr{width:28px;height:28px;flex:none}
@@ -54,7 +55,8 @@ nav{flex-wrap:wrap}
 <body><div class="app">
 <header><div><div class="brand">VENICE CASINO</div><div class="muted">HOUSE LIMIT ∞</div></div><div class="bank"><span class="chips" id="balance">1,000</span><small> CHIPS</small><span class="debtline" id="debttop">借金 0</span></div><button class="reset" id="borrow">借金する +500</button></header>
 <div class="life"><div class="row"><span id="clock">1日目 07:00</span><span>ストレス <b id="stressv">0.00</b> / 100</span></div><div class="gauge" id="gauge" role="meter" aria-label="ストレス" aria-valuemin="0" aria-valuemax="100"><i id="stressbar"></i></div><div class="row muted"><span id="recov">回復 毎秒0.00</span><span id="sleepst">起きています</span></div><div class="down" id="maxwarn" role="alert" hidden>⚠️ ストレスMAX！毎秒10万チップが消えます</div></div>
-<nav><button class="on" data-tab="coin">COIN TOSS</button><button data-tab="slot">SKILL SLOT</button><button data-tab='games'>テーブルゲーム</button><button data-tab="dbl">左右ダブル</button><button data-tab="bankp">銀行</button><button data-tab="donate">寄付</button><button data-tab='pet'>ペットショップ</button><button data-tab="rank">ランキング</button><button data-tab="home">家</button><button data-tab="shop">ショップ</button><button data-tab="stock">株</button></nav>
+<nav><button class="on" data-tab="coin">COIN TOSS</button><button data-tab="slot">SKILL SLOT</button><button data-tab='games'>テーブルゲーム</button><button data-tab="dbl">左右ダブル</button><button data-tab="bankp">銀行</button><button data-tab="donate">寄付</button><button data-tab='pet'>ペットショップ</button><button data-tab="rank">ランキング</button><button data-tab="home">家</button><button data-tab="shop">ショップ</button><button data-tab="stock">株</button><button data-tab="world">WORLD TOUR</button></nav>
+<section class="panel" id="world"><div class="card"><h2>🌍 WORLD MEDAL TOUR</h2><div class="stats"><div><small>所持チップ</small><b id="wchips">1,000</b></div><div><small>メダル換算</small><b id="wmedals">10枚</b></div><div><small>現在地</small><b id="wplace">東京</b></div><div><small>目的地</small><b id="wdest">ロンドン</b></div></div><div class="rule"><b>交換ルール：100チップ = 1メダル</b><p>1回サイコロを振ると1メダル（100チップ）消費。世界を旅してイベントや目的地ボーナスを獲得しよう！</p></div><div class="worldmap" id="worldmap"></div><div class="betrow"><button class="spinbtn" id="wroll">🎲 サイコロを振る（1メダル）</button></div><div class="msg" id="wmsg">世界旅行スタート！サイコロを振ろう。</div><div class="lastresult" id="wlog">旅の記録：まだ出発していません</div></div></section>
 <section class="panel on" id="coin"><div class="card"><h2>COIN TOSS — 2倍</h2><div class="coinstage"><div class="coin" id="coinpic"><div class="face">表</div><div class="face back">裏</div></div></div><div class="betrow"><input id="coinbet" type="number" value="50" min="10" step="10"><button class="chipbtn" data-add="coinbet" data-value="50">+50</button><button class="chipbtn" data-add="coinbet" data-value="500">+500</button></div><div class="pickrow"><button data-side="表">表に賭ける</button><button data-side="裏">裏に賭ける</button></div><div class="msg" id="coinmsg">賭ける面を選んでコインを投げよう</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>表か裏を選んで賭けます。当たると賭け金の2倍が戻ります（確率は1/2）。</p></details></div></section>
 <section class="panel" id="slot"><div class="card"><h2>SKILL SLOT — 目押し</h2><div class="modebar" id="modebar">普通モード</div><div class="slotfx" id="slotfx" aria-live="polite">🎰 READY</div><div class="jpstats" id="jpstats"><div><small>連チャン回数</small><b id="jpchain">0</b></div><div><small>JP中の獲得コイン</small><b id="jpgain">0</b></div></div><div class="machine"><div class="reels"><div class="reel" id="r0">🍒</div><div class="reel" id="r1">7️⃣</div><div class="reel" id="r2">💎</div></div><div class="stoprow"><button data-stop="0" disabled>STOP</button><button data-stop="1" disabled>STOP</button><button data-stop="2" disabled>STOP</button></div><button class="spinbtn" id="spin">SPIN</button></div><div class="betrow"><input id="slotbet" type="number" value="50" min="10" step="10"><button class="chipbtn" data-add="slotbet" data-value="50">+50</button><button class="chipbtn" data-add="slotbet" data-value="500">+500</button></div><div class="msg" id="slotmsg">SPINして、狙った位置でSTOP！</div><div class="lastresult" id="lastresult" hidden></div><table class="pay"><tr><td>3つ揃い（JACKPOT突入・継続）</td><td>1〜10x</td></tr><tr><td>いずれか2つ揃い</td><td>2x / 3x</td></tr><tr><td>JACKPOT中の3つ揃い確率</td><td>83%</td></tr></table><details class='rule' style='margin-top:15px'><summary>ルール説明</summary><p>SPINで回して、STOPを3回押すと結果が決まります。3つ揃うとJACKPOT突入で1〜10倍。突入中は3つ揃いの確率が83%で連チャン、外れると終了。2つ揃いは2倍か3倍。普通モードの3つ揃いは約1.5%、80回目は天井で確定です。</p></details></div></section>
 
@@ -116,9 +118,11 @@ nav{flex-wrap:wrap}
 <script>
 let balance=1000;const $=id=>document.getElementById(id);let debt=0,deposit=0,adminUsed=false,pending=null,nickname='',loaded=false;
 const SAVE_KEY='veniceCasinoSaveV1';
+let worldPos=0,worldDest=7,worldTrips=0,worldVisited=[];
+const worldPlaces=['東京','北京','バンコク','シンガポール','ムンバイ','ドバイ','カイロ','ロンドン','パリ','ローマ','マドリード','ニューヨーク','ワシントン','メキシコ','リオデジャネイロ','ケープタウン','ナイロビ','モスクワ','イスタンブール','ソウル','台北','シドニー','ホノルル','ロサンゼルス'];
 function net(){return balance+deposit+shares*stockPrice-debt}
 function show(){
- $('balance').textContent=balance.toLocaleString();$('debttop').textContent='借金 '+debt.toLocaleString();
+ $('balance').textContent=balance.toLocaleString();if(typeof worldRender==='function')worldRender();$('debttop').textContent='借金 '+debt.toLocaleString();
  $('s_wallet').textContent=balance.toLocaleString();$('s_dep').textContent=deposit.toLocaleString();$('s_debt').textContent=debt.toLocaleString();$('s_net').textContent=net().toLocaleString();
  save();syncScore();
  if(loaded&&debt>DEBT_MAX&&!erasing){erasing=true;setTimeout(eraseByDebt,0)}
@@ -268,7 +272,7 @@ $('adminbtn').onclick=()=>{let code=$('admincode').value;if(code==='4545'){admin
 // ---- 保存（この端末のブラウザ内） ----
 function save(){
  if(!loaded)return;
- try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,fame,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent}))}catch(e){}
+ try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,worldPos,worldDest,worldTrips,worldVisited,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,fame,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent}))}catch(e){}
 }
 function load(){
  let d=null;try{d=JSON.parse(localStorage.getItem(SAVE_KEY))}catch(e){}
@@ -276,7 +280,7 @@ function load(){
   const num=(v,def)=>Number.isFinite(v)&&v>=0?v:def;
   balance=num(d.balance,1000);debt=num(d.debt,0);deposit=num(d.deposit,0);spinCount=num(d.spinCount,0);
   adminUsed=!!d.adminUsed;adminGuaranteed=!!d.adminGuaranteed;jackpotActive=!!d.jackpotActive;jackpotChain=num(d.jackpotChain,0);jackpotGain=num(d.jackpotGain,0);
-  nickname=String(d.nickname||'').slice(0,12);pets=cleanPets(d.pets);bestEver=cleanBest(d.best);pets.forEach(noteBest);
+  nickname=String(d.nickname||'').slice(0,12);worldPos=Math.max(0,Math.min(worldPlaces.length-1,Math.floor(num(d.worldPos,0))));worldDest=Math.max(0,Math.min(worldPlaces.length-1,Math.floor(num(d.worldDest,7))));worldTrips=Math.floor(num(d.worldTrips,0));worldVisited=Array.isArray(d.worldVisited)?d.worldVisited.filter(x=>Number.isInteger(x)&&x>=0&&x<worldPlaces.length):[];pets=cleanPets(d.pets);bestEver=cleanBest(d.best);pets.forEach(noteBest);
   dpot=Math.floor(num(d.dpot,0));dstreak=Math.floor(num(d.dstreak,0));
   if(d.last){$('lastresult').textContent=d.last;$('lastresult').hidden=false}
  }
@@ -672,5 +676,19 @@ function loadLife(d){
  showBed();renderShop();showStock();showFame();
 }
 function lifeReset(){stress=0;gameMin=420;beds=[0];sleeping=false;shares=0;stockPrice=START_PRICE;stockHist=[];stockClock=0;stockCount=0;drainClock=0;fame=0;fameClock=0;showFame();$('famemsg').textContent='知名度を上げると利益が増えます';showBed();renderShop();showStock();showLife();$('shopmsg').textContent='買ったベッドは家に自動で反映されます';$('stmsg').textContent='安いときに買って、高いときに売ろう'}
+// ---- 桃鉄ワールド風メダル世界旅行（100チップ=1メダル） ----
+function worldRender(){
+ $('wchips').textContent=balance.toLocaleString()+' chips';$('wmedals').textContent=Math.floor(balance/100).toLocaleString()+'枚';$('wplace').textContent=worldPlaces[worldPos];$('wdest').textContent=worldPlaces[worldDest];
+ const map=$('worldmap');map.textContent='';worldPlaces.forEach((name,i)=>{const t=el('div','worldtile'+(i===worldPos?' current':'')+(i===worldDest?' dest':'')+(worldVisited.includes(i)?' visited':''));t.append(el('b','',name),el('small','',i===worldPos?'📍 現在地':i===worldDest?'🎯 目的地':worldVisited.includes(i)?'✓ 訪問済み':'世界マップ'));map.append(t)});
+}
+function worldRoll(){
+ const cost=100;if(balance<cost){$('wmsg').textContent='チップ不足！1メダル（100チップ）必要だよ。';return}
+ balance-=cost;const dice=1+Math.floor(Math.random()*6);worldPos=(worldPos+dice)%worldPlaces.length;worldTrips++;if(!worldVisited.includes(worldPos))worldVisited.push(worldPos);
+ let text=`🎲 ${dice}マス進んで ${worldPlaces[worldPos]} に到着！`;
+ if(worldPos===worldDest){const prize=10+Math.floor(Math.random()*11);balance+=prize*100;text+=`\n🏆 目的地到着！${prize}メダル（${(prize*100).toLocaleString()}チップ）獲得！`;worldDest=(worldDest+8+Math.floor(Math.random()*8))%worldPlaces.length;while(worldDest===worldPos)worldDest=(worldDest+1)%worldPlaces.length;}
+ else {const event=Math.random();if(event<.38){const prize=1+Math.floor(Math.random()*5);balance+=prize*100;text+=`\n💰 世界のボーナス！${prize}メダル獲得！`;}else if(event<.58){const loss=1+Math.floor(Math.random()*3),actual=Math.min(balance,loss*100);balance-=actual;text+=`\n🧾 旅の出費 −${actual/100}メダル`;}else if(event<.72){const prize=8;balance+=prize*100;text+=`\n🎁 ラッキーイベント！${prize}メダル獲得！`;}else text+='\n🌐 何も起きなかった。次の都市へ！';}
+ $('wmsg').textContent=text;$('wlog').textContent=`旅の記録：${worldTrips}回｜訪問都市 ${worldVisited.length}/${worldPlaces.length}`;worldRender();show();save();
+}
+$('wroll').onclick=worldRoll;
 load();renderPets();showLife();startRanking();
 </script></body></html>

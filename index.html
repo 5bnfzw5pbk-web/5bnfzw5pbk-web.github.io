@@ -13,7 +13,7 @@ nav{display:flex;gap:8px;margin:12px 0}nav button{flex:1;font-size:12px}nav butt
 .panel{display:none}.panel.on{display:block}.card{padding:16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#131c18,#090e0c);box-shadow:0 12px 35px #0008}h2{margin:0 0 18px;font:700 19px Georgia,serif;color:var(--gold);letter-spacing:.04em}
 .betrow,.pickrow,.stoprow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}input{width:105px;min-width:0;background:#050807;color:var(--gold);border:1px solid #52645a;border-radius:8px;padding:10px;font-size:16px}.chipbtn{padding:9px 12px}.pickrow button{flex:1}.msg{padding:12px;border-radius:8px;background:#07100b;border:1px solid #304a3a;color:#c9d8cb;min-height:42px}.msg.win{color:#ffe58a;border-color:var(--gold)}.coinstage{height:190px;display:grid;place-items:center;perspective:700px}.coin{width:110px;height:110px;position:relative;transform-style:preserve-3d;transition:transform 1s}.face{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f9e9a6,#b88a20);border:7px double #6c4c0d;color:#211800;font-size:30px;font-weight:bold;backface-visibility:hidden}.back{transform:rotateY(180deg)}.coin.flip{transform:rotateY(1800deg)}
 .machine{border:1px solid var(--gold);border-radius:12px;padding:14px;background:#050807}.reels{display:flex;gap:8px}.reel{height:92px;flex:1;overflow:hidden;border:2px solid #9d812e;background:#f1e7c6;color:#16120a;border-radius:8px;display:grid;place-items:center;font-size:35px;font-weight:bold}.stoprow button{flex:1}.spinbtn{width:100%;background:linear-gradient(#e5c65c,#9a711b);color:#171205;border:0;font-size:17px;letter-spacing:.1em}.pay{width:100%;margin-top:15px;border-collapse:collapse;font-size:13px}.pay td{padding:7px;border-bottom:1px solid #26352d}.pay td:last-child{text-align:right;color:var(--gold)}
-.jackpot-overlay{display:none;position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#ffe987 0%,#d49c19 18%,#210c27 55%,#020202 100%);color:#fff4a8;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:clamp(42px,13vw,86px);font-weight:1000;font-style:italic;text-shadow:0 0 12px #fff,0 0 35px #ffb300,0 0 70px #f20;animation:jackflash .18s infinite alternate}.jackpot-overlay span{font-size:clamp(32px,9vw,64px);margin-top:20px}.jackpot-overlay.show{display:flex}.slotfx{margin:0 0 10px;text-align:center;padding:10px;border:1px solid #6e5620;border-radius:9px;color:#f5d66f;background:linear-gradient(90deg,#101712,#33270c,#101712);font-weight:900;letter-spacing:.12em;text-shadow:0 0 12px #d4af37}.machine.jackpot{animation:jackpot .45s ease-in-out 4;border-color:#ffe57b;box-shadow:0 0 28px #d4af37}.reel.spinning{animation:reelpulse .16s linear infinite}.admin{margin-top:20px;padding:12px;border:1px solid #39453c;border-radius:10px;background:#080d0a}.admin label{display:block;font-size:12px;color:#aab6a8;margin-bottom:8px}.adminrow{display:flex;gap:8px}.adminrow input{flex:1;width:0}.adminrow button{border-color:#8d7330;color:#e5c65c}@keyframes jackflash{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.8);transform:scale(1.04)}}@keyframes jackpot{50%{transform:scale(1.025);filter:brightness(1.7)}}@keyframes reelpulse{50%{filter:blur(1px);transform:translateY(2px)}}.modebar{margin:0 0 10px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.1em;color:#a8b4aa}.modebar.jp{color:#ffe57b;text-shadow:0 0 10px #d4af37}
+.jackpot-overlay{display:none;position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#ffe987 0%,#d49c19 18%,#210c27 55%,#020202 100%);color:#fff4a8;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:clamp(42px,13vw,86px);font-weight:1000;font-style:italic;text-shadow:0 0 12px #fff,0 0 35px #ffb300,0 0 70px #f20;animation:jackflash .18s infinite alternate}.jackpot-overlay span{font-size:clamp(32px,9vw,64px);margin-top:20px}.jackpot-overlay.show{display:flex}.slotfx{margin:0 0 10px;text-align:center;padding:10px;border:1px solid #6e5620;border-radius:9px;color:#f5d66f;background:linear-gradient(90deg,#101712,#33270c,#101712);font-weight:900;letter-spacing:.12em;text-shadow:0 0 12px #d4af37}.machine.jackpot{animation:jackpot .45s ease-in-out 4;border-color:#ffe57b;box-shadow:0 0 28px #d4af37}.reel{position:relative}.reel span{position:absolute;inset:0;display:grid;place-items:center;will-change:transform}.admin{margin-top:20px;padding:12px;border:1px solid #39453c;border-radius:10px;background:#080d0a}.admin label{display:block;font-size:12px;color:#aab6a8;margin-bottom:8px}.adminrow{display:flex;gap:8px}.adminrow input{flex:1;width:0}.adminrow button{border-color:#8d7330;color:#e5c65c}@keyframes jackflash{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.8);transform:scale(1.04)}}@keyframes jackpot{50%{transform:scale(1.025);filter:brightness(1.7)}}@keyframes reelpulse{50%{filter:blur(1px);transform:translateY(2px)}}.modebar{margin:0 0 10px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.1em;color:#a8b4aa}.modebar.jp{color:#ffe57b;text-shadow:0 0 10px #d4af37}
 .jpstats{display:none;gap:8px;margin:0 0 10px}.jpstats.show{display:flex}.jpstats div,.lastresult{border:1px solid var(--gold);border-radius:9px;background:#201807;padding:8px;text-align:center}.jpstats div{flex:1}.jpstats b{display:block;font-size:24px;color:#ffe57b;overflow-wrap:anywhere}
 .lastresult{margin-top:10px;font-size:13px;line-height:1.7;color:#f5d66f}.lastresult[hidden]{display:none}
 .card.jpmode{border-color:var(--gold);box-shadow:0 0 24px #d4af3766}
@@ -47,6 +47,7 @@ nav{flex-wrap:wrap}
 .up{color:#6fdc8c}.down{color:#ff9c8f}.hist{list-style:none;padding:0;margin:12px 0 0;font-size:13px}.hist li{display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid #26352d}
 .code-overlay{position:fixed;inset:0;z-index:120;background:#020303f2;display:flex;align-items:center;justify-content:center;padding:20px}.code-overlay input{width:100%;text-align:center}
 .code-overlay[hidden]{display:none}
+.notice{position:fixed;left:16px;right:16px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:110;max-width:520px;margin:auto;padding:12px;border:1px solid #ff9c8f;border-radius:10px;background:#2a1210;color:#ffd5cf;font-size:14px}.notice[hidden],.code-overlay[hidden]{display:none}
 #sndbtn{position:fixed;right:10px;bottom:10px;z-index:50;width:44px;height:44px;border-radius:50%;padding:0;font-size:20px}
 </style>
 </head>
@@ -70,12 +71,12 @@ nav{flex-wrap:wrap}
 <div class="betrow"><input id="donamt" type="number" inputmode="numeric" value="500" min="1" step="100" aria-label="金額"><button class="chipbtn" data-add="donamt" data-value="500">+500</button></div>
 <div class="betrow"><button class="main" id="boxput" disabled>寄付する</button><button class="main" id="boxtake" disabled>受け取る</button><button class="main" id="boxall" disabled>全部受け取る</button></div>
 <div class="msg" id="boxmsg" aria-live="polite">ランキングタブで接続すると使えます</div></div></section>
-<section class="panel" id="bankp"><div class="card"><h2>VENICE BANK — 利子なし</h2>
+<section class="panel" id="bankp"><div class="card"><h2>VENICE BANK — 返済は2倍</h2>
 <div class="stats"><div><small>手持ち</small><b id="s_wallet"></b></div><div><small>預金</small><b id="s_dep"></b></div><div class="debt"><small>借金</small><b id="s_debt"></b></div><div><small>純資産（手持ち＋預金＋株−借金）</small><b id="s_net"></b></div></div>
 <div class="betrow"><input id="bankamt" type="number" inputmode="numeric" value="500" min="1" step="100" aria-label="金額"><button class="chipbtn" data-add="bankamt" data-value="500">+500</button></div>
 <h3 class="sub">借金</h3><div class="betrow"><button class="main" data-bank="borrow">借りる</button><button class="main" data-bank="repay">返す</button><button class="main" data-bank="repayall">返せるだけ返す</button></div>
 <h3 class="sub">預金</h3><div class="betrow"><button class="main" data-bank="deposit">預ける</button><button class="main" data-bank="withdraw">引き出す</button></div>
-<div class="msg" id="bankmsg" aria-live="polite">利子はかかりません</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>借金も預金も利子はありません。純資産＝手持ち＋預金＋株の価値−借金で、ランキングの順位になります。</p></details>
+<div class="msg" id="bankmsg" aria-live="polite">借りた金額の2倍が借金になります（借金は10万まで）</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>借金は借りた金額の2倍になります（500借りると借金1,000）。借金は10万まで借りられます（一度に借りられるのは最大5万）。借金が10万を超えると、データが全部消えます（株の倒産で増える100万も対象です）。預金に利子はありません。純資産＝手持ち＋預金＋株の価値−借金で、ランキングの順位になります。</p></details>
 <h3 class="sub">データ</h3><div class="betrow"><button class="main" id="wipe">最初からやり直す</button></div></div></section>
 <section class='panel' id='games'><div class='card'><h2>TABLE GAMES</h2><div class='betrow ranktabs'><button class='on' data-g='bj'>ブラックジャック</button><button data-g='rl'>ルーレット</button><button data-g='ch'>チンチロ</button><button data-g='hr'>競馬</button><button data-g='jk'>ジャンケン</button></div>
 <div class='gp on' id='g_bj'><details class='rule'><summary>ルール説明</summary><p>カードの合計を21に近づける勝負。21を超えるとバースト（負け）。Aは1か11、J・Q・Kは10。ディーラーは17以上になるまで引きます。勝ちは賭け金の2倍、最初の2枚で21（ブラックジャック）は2.5倍、引き分けは返金。ダブルは賭け金を倍にして1枚だけ引いて勝負。途中でページを閉じると賭け金は戻りません。</p></details><div class='hand'><small>ディーラー</small><div id='bjd'></div></div><div class='hand'><small>あなた</small><div id='bjp'></div></div><div class='betrow'><input id='bjbet' type='number' value='50' min='10' step='10'><button class='chipbtn' data-add='bjbet' data-value='50'>+50</button><button class='chipbtn' data-add='bjbet' data-value='500'>+500</button></div><div class='betrow'><button class='main' id='bjdeal'>ディール</button><button class='main' id='bjhit'>ヒット</button><button class='main' id='bjstand'>スタンド</button><button class='main' id='bjdbl'>ダブル</button></div><div class='msg' id='bjmsg'>賭け金を決めてディール</div></div>
@@ -88,9 +89,12 @@ nav{flex-wrap:wrap}
 <section class="panel" id="home"><div class="card"><h2>MY HOME — 家</h2>
 <details class="rule"><summary>ルール説明</summary><p>カジノで1回負けるとストレスが1増えます（最大100）。100のままだと、毎秒10万チップが手持ちから消えます（足りない分は預金から）。ベッドをタップすると寝て回復し、もう一度タップするか別のタブに移ると起きます。お家とお庭に出したペットは、どの画面でも自動でストレスを減らします。時間は現実の1秒がゲーム内の1分で、ページを閉じている間は進みません。</p></details>
 <button class="bed" id="bedbtn"><span class="ic" id="bedic">🛏️</span><b id="bedname"></b><span id="bedhint"></span></button></div></section>
-<section class="panel" id="shop"><div class="card"><h2>SHOP — ショップ</h2><div class="msg" id="shopmsg" aria-live="polite">買ったベッドは家に自動で反映されます</div><h3 class="sub">ベッド</h3><div id="bedlist"></div></div></section>
+<section class="panel" id="shop"><div class="card"><h2>SHOP — ショップ</h2><div class="msg" id="shopmsg" aria-live="polite">買ったベッドは家に自動で反映されます</div><h3 class="sub">ベッド</h3><div id="bedlist"></div><h3 class="sub">知名度</h3>
+<div class="stats" style="margin-top:12px"><div><small>知名度</small><b id="famecnt">0人</b></div><div><small>毎秒の利益</small><b id="fameinc">+0</b></div></div>
+<div class="muted">1人10万チップ。1人につき毎秒100チップ（ページを開いている間）</div>
+<div class="betrow"><button class="main" data-fame="1">1人買う</button><button class="main" data-fame="10">10人買う</button><button class="main" data-fame="max">買えるだけ</button></div><div class="msg" id="famemsg" aria-live="polite">知名度を上げると利益が増えます</div></div></section>
 <section class="panel" id="stock"><div class="card"><h2>STOCK — 株</h2>
-<details class="rule"><summary>ルール説明</summary><p>株価は現実の2分ごとに変わります。上がる確率50%（＋200〜2,000）、下がる確率50%（−200〜2,000）で、大きい変化ほど出にくくなります。10以下になると倒産し、1,000で再上場します。倒産したとき株を持っていると、持ち株が0になり、借金が100万増えます。株ではストレスは増えません。</p></details>
+<details class="rule"><summary>ルール説明</summary><p>株価は現実の2分ごとに変わります。上がる確率50%（＋200〜2,000）、下がる確率50%（−200〜2,000）で、大きい変化ほど出にくくなります。10以下になると倒産し、1,000で再上場します。倒産したとき株を持っていると、持ち株が0になり、借金が100万増えます（借金が10万を超えるのでデータが全部消えます）。株ではストレスは増えません。</p></details>
 <div class="stats"><div><small>現在の株価</small><b id="stprice"></b></div><div><small>次の変動まで</small><b id="stnext"></b></div><div><small>持ち株</small><b id="stheld"></b></div><div><small>持ち株の価値</small><b id="stvalue"></b></div></div>
 <div class="betrow"><input id="stqty" type="number" inputmode="numeric" value="1" min="1" step="1" aria-label="株数"><span class="muted">株</span></div>
 <div class="betrow"><button class="main" id="stbuy">買う</button><button class="main" id="stsell">売る</button></div><div class="betrow"><button class="main" id="stbuyall">買えるだけ買う</button><button class="main" id="stsellall">全部売る</button></div>
@@ -106,6 +110,7 @@ nav{flex-wrap:wrap}
 <div class="admin"><label for="admincode">管理者コマンド（全ゲーム共通）</label><div class="adminrow"><input id="admincode" type="password" inputmode="numeric" maxlength="4" placeholder="コード入力"><button id="adminbtn">実行</button></div><div class="muted" id="adminmsg">コードを入力</div></div>
 </div>
 <div class="code-overlay" id="codeoverlay" role="dialog" aria-modal="true" aria-labelledby="codetitle" hidden><div class="endbox"><h3 id="codetitle">秘密のコード</h3><p>半角の英数字で12文字以上</p><input id="codein" aria-label="秘密のコード" maxlength="64" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"><p id="codemsg" aria-live="polite">2人で同じコードを入れてください</p><button id="codego">つなぐ</button><button id="codeskip">つながずに遊ぶ</button></div></div>
+<div class="notice" id="notice" role="alert" hidden></div><div class="code-overlay" id="eraseoverlay" role="alertdialog" aria-modal="true" aria-labelledby="erasetitle" hidden><div class="endbox"><h3 id="erasetitle">データ消去</h3><p>借金が10万を超えたので、データがすべて消えました</p><button id="eraseclose">最初から始める</button></div></div>
 <button id='sndbtn' aria-label='音のオン・オフ'>🔊</button><div class="jackpot-overlay" id="jackoverlay">JACKPOT!!!<span>🎉🎰✨🎉</span></div>
 <div class="end-overlay" id="endoverlay" role="dialog" aria-modal="true" aria-labelledby="endtitle"><div class="endbox"><h3 id="endtitle">連チャン終了</h3><p>最終連チャン回数<b id="endchain"></b></p><p>JP中の獲得コイン<b id="endgain"></b></p><button id="endclose">普通モードに戻る</button></div></div>
 <script>
@@ -116,15 +121,20 @@ function show(){
  $('balance').textContent=balance.toLocaleString();$('debttop').textContent='借金 '+debt.toLocaleString();
  $('s_wallet').textContent=balance.toLocaleString();$('s_dep').textContent=deposit.toLocaleString();$('s_debt').textContent=debt.toLocaleString();$('s_net').textContent=net().toLocaleString();
  save();syncScore();
+ if(loaded&&debt>DEBT_MAX&&!erasing){erasing=true;setTimeout(eraseByDebt,0)}
 }function bet(id){let n=Math.floor(Number($(id).value));return Number.isFinite(n)&&n>=10?n:0}function pay(id,n){if(!n||balance<n){$(id).textContent='チップが足りないよ。借りるボタンで追加！';return false}balance-=n;show();snd('bet');return true}function win(n,q){balance+=n;show();if(!q)snd('win')}
-function borrow(n){balance+=n;debt+=n;show()}
+const DEBT_RATE=2,DEBT_MAX=100000;
+function borrow(n){
+ if(debt+n*DEBT_RATE>DEBT_MAX){const can=Math.max(0,Math.floor((DEBT_MAX-debt)/DEBT_RATE));notice(can?`借金は10万までです。今借りられるのは${can.toLocaleString()}チップまで`:'借金の上限（10万）なので借りられません');return false}
+ balance+=n;debt+=n*DEBT_RATE;show();return true;
+}
 $('borrow').onclick=()=>borrow(500);
 function bankMessage(t){$('bankmsg').textContent=t}
 document.querySelectorAll('[data-bank]').forEach(b=>b.onclick=()=>{
  const act=b.dataset.bank,n=act==='repayall'?Math.min(balance,debt):Math.floor(Number($('bankamt').value)),f=n.toLocaleString();
  if(act==='repayall'&&n<=0)return bankMessage(debt?'返すための手持ちがありません':'借金はありません');
  if(!Number.isSafeInteger(n)||n<1||n>1e12)return bankMessage('1以上の金額を入力してください（上限1兆）');
- if(act==='borrow'){borrow(n);return bankMessage(`${f}チップ借りました`)}
+ if(act==='borrow'){if(borrow(n))bankMessage(`${f}チップ借りました（借金は+${(n*DEBT_RATE).toLocaleString()}）`);return}
  if(act==='repay'||act==='repayall'){
   if(n>debt)return bankMessage(debt?`借金は${debt.toLocaleString()}チップです。それ以下の金額にしてください`:'借金はありません');
   if(n>balance)return bankMessage('手持ちが足りません');
@@ -142,7 +152,7 @@ const symbols=['7️⃣','💎','⭐','🔔','🍒','🍋','BAR','🍀'];
 const NORMAL_TRIPLE_RATE=0.015; // 普通モードで3つ揃う確率（1.5%）
 const JACKPOT_TRIPLE_RATE=0.83; // ジャックポットモードで3つ揃う確率（83%）
 const ceilingSpin=80;
-let stopped=[true,true,true],timer,slotStake=0,adminGuaranteed=false,finalSymbols=[],spinCount=0,spinIsCeiling=false;
+let stopped=[true,true,true],reelFrame=0,reels=[],slotStake=0,adminGuaranteed=false,finalSymbols=[],spinCount=0,spinIsCeiling=false;
 let jackpotActive=false,jackpotChain=0,jackpotGain=0,fxTimers=[];
 function slotMessage(text,winState=false){$('slotmsg').className='msg'+(winState?' win':'');$('slotmsg').textContent=text}
 function randomSymbol(){return symbols[Math.floor(Math.random()*symbols.length)]}
@@ -192,11 +202,37 @@ function startSlot(){
  pending={symbols:finalSymbols,stake:n,ceiling:spinIsCeiling};save();
  stopped=[false,false,false];document.querySelectorAll('[data-stop]').forEach(b=>b.disabled=false);
  $('spin').disabled=true;$('slotfx').textContent=spinIsCeiling?'👑 CEILING SPIN!':'🎰 SPINNING...';
- document.querySelectorAll('.reel').forEach(el=>el.classList.add('spinning'));
- timer=setInterval(()=>{stopped.forEach((done,i)=>{if(!done)$('r'+i).textContent=randomSymbol()})},65);
+ startReels();
  slotMessage(spinIsCeiling?'天井！この回は3つ揃い確定！':adminGuaranteed?'管理者モード：3つ揃い確定！リールを停止！':'リールを止めて！');
 }
 $('spin').onclick=startSlot;
+// 絵柄を上から下へ流す。止めると、判定済みの絵柄が上から降りてきて止まる
+const REEL_MS=130; // 絵柄1コマが流れる時間
+function startReels(){
+ reels=[0,1,2].map(i=>{
+  const el=$('r'+i),cur=document.createElement('span'),next=document.createElement('span');
+  cur.textContent=el.textContent;next.textContent=randomSymbol();el.textContent='';el.append(next,cur);
+  next.style.transform='translateY(-100%)';
+  return {el,cur,next,pos:i*.3,queued:false,done:false};
+ });
+ let last=performance.now();
+ const frame=now=>{
+  const step=Math.min(.9,Math.max(0,(now-last)/REEL_MS));last=now;
+  reels.forEach((r,i)=>{
+   if(r.done)return;r.pos+=step;
+   if(r.pos>=1){
+    r.pos-=1;
+    if(r.queued){r.done=true;r.el.textContent=finalSymbols[i];snd('tick');return}
+    r.cur.textContent=r.next.textContent;
+    if(stopped[i]){r.next.textContent=finalSymbols[i];r.queued=true}else r.next.textContent=randomSymbol();
+   }
+   r.cur.style.transform=`translateY(${r.pos*100}%)`;r.next.style.transform=`translateY(${(r.pos-1)*100}%)`;
+  });
+  if(reels.every(r=>r.done)){$('spin').disabled=false;settle();return}
+  reelFrame=requestAnimationFrame(frame);
+ };
+ reelFrame=requestAnimationFrame(frame);
+}
 // 停止後の表示絵柄（finalSymbols）だけで当たりを判定する
 function judge(){
  if(isTriple(finalSymbols)){
@@ -227,17 +263,12 @@ function settle(){
 }
 document.querySelectorAll('[data-stop]').forEach(b=>b.onclick=()=>{
  let i=+b.dataset.stop;if(stopped[i])return;stopped[i]=true;b.disabled=true;snd('tick');
- $('r'+i).textContent=finalSymbols[i];$('r'+i).classList.remove('spinning');
- if(stopped.every(Boolean)){
-  clearInterval(timer);$('spin').disabled=false;
-  settle();
- }
 });
 $('adminbtn').onclick=()=>{let code=$('admincode').value;if(code==='4545'){adminGuaranteed=true;adminUsed=true;save();removeScore();$('adminmsg').textContent='管理者モード ON（全ゲーム必ず当たり）';$('adminmsg').style.color='#ffe58a';$('slotfx').textContent='🔓 ADMIN ON';}else if(code==='1919'){adminGuaranteed=false;$('adminmsg').textContent='管理者モード OFF';$('adminmsg').style.color='#aab6a8';$('slotfx').textContent='🔒 ADMIN OFF';save();}else{$('adminmsg').textContent='コードが違います';$('adminmsg').style.color='#d88'}$('admincode').value='';};
 // ---- 保存（この端末のブラウザ内） ----
 function save(){
  if(!loaded)return;
- try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent}))}catch(e){}
+ try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,fame,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent}))}catch(e){}
 }
 function load(){
  let d=null;try{d=JSON.parse(localStorage.getItem(SAVE_KEY))}catch(e){}
@@ -258,29 +289,36 @@ function load(){
  }
  $('rankin').value=nickname;show();showCount();showDbl();if(dpot)dblMessage('前回の続きです。続けるか受け取るか選ぼう');
 }
+function resetAll(){
+ lifeReset();petReset();dpot=0;dstreak=0;dchoosing=false;showDbl();dblMessage('賭け金を決めて、左か右を選ぼう');cancelAnimationFrame(reelFrame);clearEffects();pending=null;stopped=[true,true,true];$('spin').disabled=false;
+ document.querySelectorAll('[data-stop]').forEach(x=>x.disabled=true);['7️⃣','💎','⭐'].forEach((x,i)=>$('r'+i).textContent=x);
+ balance=1000;debt=0;deposit=0;spinCount=0;adminUsed=false;adminGuaranteed=false;jackpotActive=false;jackpotChain=0;jackpotGain=0;
+ $('lastresult').textContent='';$('lastresult').hidden=true;$('slotfx').textContent='🎰 READY';slotMessage('SPINして、狙った位置でSTOP！');
+ showMode();showCount();show();bankMessage('最初の状態に戻しました');
+}
 $('wipe').onclick=()=>{
  const b=$('wipe');
  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='もう一度押すと全部消えます';setTimeout(()=>{b.dataset.sure='';b.textContent='最初からやり直す'},4000);return}
- lifeReset();petReset();dpot=0;dstreak=0;dchoosing=false;showDbl();dblMessage('賭け金を決めて、左か右を選ぼう');clearInterval(timer);clearEffects();pending=null;stopped=[true,true,true];$('spin').disabled=false;
- document.querySelectorAll('[data-stop]').forEach(x=>x.disabled=true);document.querySelectorAll('.reel').forEach(x=>x.classList.remove('spinning'));
- balance=1000;debt=0;deposit=0;spinCount=0;adminUsed=false;adminGuaranteed=false;jackpotActive=false;jackpotChain=0;jackpotGain=0;
- $('lastresult').textContent='';$('lastresult').hidden=true;$('slotfx').textContent='🎰 READY';slotMessage('SPINして、狙った位置でSTOP！');
- b.dataset.sure='';b.textContent='最初からやり直す';showMode();showCount();show();bankMessage('最初の状態に戻しました');
+ b.dataset.sure='';b.textContent='最初からやり直す';resetAll();
 };
+let erasing=false,noticeT=null;
+function notice(t){const n=$('notice');n.textContent=t;n.hidden=false;clearTimeout(noticeT);noticeT=setTimeout(()=>n.hidden=true,5000)}
+function eraseByDebt(){erasing=false;if(debt<=DEBT_MAX)return;resetAll();$('eraseoverlay').hidden=false}
+$('eraseclose').onclick=()=>$('eraseoverlay').hidden=true;
 // ---- オンラインランキング ----
 let db=null,myId=null,joined=false,syncTimer=null,writing=Promise.resolve(),lastSent='';
 function rankMessage(t){$('rankmsg').textContent=t}
 function queue(job){writing=writing.then(job).catch(()=>{lastSent='';rankMessage('ランキングに書き込めませんでした。閲覧のみの共有設定か、通信エラーの可能性があります')});return writing}
 function syncScore(){
  if(!db||!joined||adminUsed)return;
- clearTimeout(syncTimer);syncTimer=setTimeout(()=>queue(async()=>{
+ if(syncTimer)return;syncTimer=setTimeout(()=>{syncTimer=null;queue(async()=>{
   if(adminUsed||!joined)return;
   const bp=bestPet(),key=nickname+'|'+net()+'|'+debt+'|'+(bp?bp.type+bp.kg:'');if(key===lastSent)return;
   const rd={name:nickname,score:net(),debt};if(bp){rd.pet=bp.kg;rd.petType=bp.type}await db.doc('rankings/'+myId).set(rd);lastSent=key;rankMessage('登録中：スコアは自動で更新されます');
- }),1500);
+ })},1500);
 }
 function removeScore(){
- if(!db)return;clearTimeout(syncTimer);const was=joined;joined=false;lastSent='';
+ if(!db)return;clearTimeout(syncTimer);syncTimer=null;const was=joined;joined=false;lastSent='';
  if(was)queue(async()=>{await db.doc('rankings/'+myId).delete();rankMessage('管理者モードを使ったため、ランキングから外しました')});
 }
 function renderRank(snap){
@@ -586,6 +624,14 @@ function trade(buy,all){
  show();showStock();$('stmsg').textContent=`${n.toLocaleString()}株を${total.toLocaleString()}チップで${buy?'買いました':'売りました'}`;
 }
 $('stbuy').onclick=()=>trade(true);$('stsell').onclick=()=>trade(false);$('stbuyall').onclick=()=>trade(true,true);$('stsellall').onclick=()=>trade(false,true);
+// ---- 知名度 ----
+const FAME_PRICE=1e5,FAME_INCOME=100,FAME_MAX=1e9;let fame=0,fameClock=0;
+function showFame(){$('famecnt').textContent=fame.toLocaleString()+'人';$('fameinc').textContent='+'+(fame*FAME_INCOME).toLocaleString()}
+document.querySelectorAll('[data-fame]').forEach(b=>b.onclick=()=>{
+ const max=Math.min(Math.floor(balance/FAME_PRICE),FAME_MAX-fame),n=b.dataset.fame==='max'?max:Number(b.dataset.fame);
+ if(n<1||n>max){$('famemsg').textContent='チップが足りません（1人10万）';return}
+ balance-=n*FAME_PRICE;fame+=n;show();showFame();$('famemsg').textContent=`知名度を${n.toLocaleString()}人買いました`;
+});
 // ---- 時間を進める（画面を開いている間だけ） ----
 function advance(sec){
  const before=day();gameMin+=sec;
@@ -599,6 +645,8 @@ function advance(sec){
    if(a+b>0){balance-=a;deposit-=b;changed=true}
   }
  }else drainClock=0;
+ // 知名度の利益（1秒ごと）
+ fameClock+=sec;while(fameClock>=1){fameClock-=1;if(fame){balance+=fame*FAME_INCOME;changed=true}}
  stockClock+=sec;
  while(stockClock>=STOCK_SEC){stockClock-=STOCK_SEC;stockStep();changed=true}
  if(changed){show();showStock()}
@@ -616,12 +664,13 @@ function loadLife(d){
   const num=(v,def,max)=>Number.isFinite(v)&&v>=0&&v<=max?v:def;
   stress=num(d.stress,0,100);gameMin=num(d.gameMin,420,1e12);shares=Math.floor(num(d.shares,0,1e15));
   stockPrice=Math.floor(num(d.stockPrice,START_PRICE,1e6))||START_PRICE;
+  fame=Math.floor(num(d.fame,0,FAME_MAX));
   stockClock=num(d.stockClock,0,STOCK_SEC);stockCount=Math.floor(num(d.stockCount,0,1e12));
   if(Array.isArray(d.beds))beds=[0,...d.beds.filter(i=>i>0&&BEDS[i])];
   if(Array.isArray(d.stockHist)&&'stockCount' in d)stockHist=d.stockHist.filter(h=>h&&Number.isFinite(h.price)).slice(0,7).map(h=>({d:Number(h.d)||0,up:!!h.up,text:String(h.text).slice(0,30),price:h.price}));
  }
- showBed();renderShop();showStock();
+ showBed();renderShop();showStock();showFame();
 }
-function lifeReset(){stress=0;gameMin=420;beds=[0];sleeping=false;shares=0;stockPrice=START_PRICE;stockHist=[];stockClock=0;stockCount=0;drainClock=0;showBed();renderShop();showStock();showLife();$('shopmsg').textContent='買ったベッドは家に自動で反映されます';$('stmsg').textContent='安いときに買って、高いときに売ろう'}
+function lifeReset(){stress=0;gameMin=420;beds=[0];sleeping=false;shares=0;stockPrice=START_PRICE;stockHist=[];stockClock=0;stockCount=0;drainClock=0;fame=0;fameClock=0;showFame();$('famemsg').textContent='知名度を上げると利益が増えます';showBed();renderShop();showStock();showLife();$('shopmsg').textContent='買ったベッドは家に自動で反映されます';$('stmsg').textContent='安いときに買って、高いときに売ろう'}
 load();renderPets();showLife();startRanking();
 </script></body></html>

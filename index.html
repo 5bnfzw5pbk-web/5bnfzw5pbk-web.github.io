@@ -207,7 +207,7 @@ function startSlot(){
 }
 $('spin').onclick=startSlot;
 // 絵柄を上から下へ流す。止めると、判定済みの絵柄が上から降りてきて止まる
-const REEL_MS=130; // 絵柄1コマが流れる時間
+const REEL_MS=220; // 絵柄1コマが流れる時間
 function startReels(){
  reels=[0,1,2].map(i=>{
   const el=$('r'+i),cur=document.createElement('span'),next=document.createElement('span');

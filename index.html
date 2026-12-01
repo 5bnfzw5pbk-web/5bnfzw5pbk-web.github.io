@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>VENICE CASINO</title>
 <style>
 :root{--gold:#d4af37;--bg:#080b0b;--panel:#111817;--line:#31413b;--green:#123d2b;--text:#f5f0df}
@@ -13,7 +13,7 @@ nav{display:flex;gap:8px;margin:12px 0}nav button{flex:1;font-size:12px}nav butt
 .panel{display:none}.panel.on{display:block}.card{padding:16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#131c18,#090e0c);box-shadow:0 12px 35px #0008}h2{margin:0 0 18px;font:700 19px Georgia,serif;color:var(--gold);letter-spacing:.04em}
 .betrow,.pickrow,.stoprow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}input{width:105px;min-width:0;background:#050807;color:var(--gold);border:1px solid #52645a;border-radius:8px;padding:10px;font-size:16px}.chipbtn{padding:9px 12px}.pickrow button{flex:1}.msg{padding:12px;border-radius:8px;background:#07100b;border:1px solid #304a3a;color:#c9d8cb;min-height:42px}.msg.win{color:#ffe58a;border-color:var(--gold)}.coinstage{height:190px;display:grid;place-items:center;perspective:700px}.coin{width:110px;height:110px;position:relative;transform-style:preserve-3d;transition:transform 1s}.face{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f9e9a6,#b88a20);border:7px double #6c4c0d;color:#211800;font-size:30px;font-weight:bold;backface-visibility:hidden}.back{transform:rotateY(180deg)}.coin.flip{transform:rotateY(1800deg)}
 .machine{border:1px solid var(--gold);border-radius:12px;padding:14px;background:#050807}.reels{display:flex;gap:8px}.reel{height:92px;flex:1;overflow:hidden;border:2px solid #9d812e;background:#f1e7c6;color:#16120a;border-radius:8px;display:grid;place-items:center;font-size:35px;font-weight:bold}.stoprow button{flex:1}.spinbtn{width:100%;background:linear-gradient(#e5c65c,#9a711b);color:#171205;border:0;font-size:17px;letter-spacing:.1em}.pay{width:100%;margin-top:15px;border-collapse:collapse;font-size:13px}.pay td{padding:7px;border-bottom:1px solid #26352d}.pay td:last-child{text-align:right;color:var(--gold)}
-.jackpot-overlay{display:none;position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#ffe987 0%,#d49c19 18%,#210c27 55%,#020202 100%);color:#fff4a8;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:clamp(42px,13vw,86px);font-weight:1000;font-style:italic;text-shadow:0 0 12px #fff,0 0 35px #ffb300,0 0 70px #f20;animation:jackflash .18s infinite alternate}.jackpot-overlay span{font-size:clamp(32px,9vw,64px);margin-top:20px}.jackpot-overlay.show{display:flex}.slotfx{margin:0 0 10px;text-align:center;padding:10px;border:1px solid #6e5620;border-radius:9px;color:#f5d66f;background:linear-gradient(90deg,#101712,#33270c,#101712);font-weight:900;letter-spacing:.12em;text-shadow:0 0 12px #d4af37}.machine.jackpot{animation:jackpot .45s ease-in-out 4;border-color:#ffe57b;box-shadow:0 0 28px #d4af37}.reel{position:relative}.reel span{position:absolute;inset:0;display:grid;place-items:center;will-change:transform}.admin{margin-top:20px;padding:12px;border:1px solid #39453c;border-radius:10px;background:#080d0a}.admin label{display:block;font-size:12px;color:#aab6a8;margin-bottom:8px}.adminrow{display:flex;gap:8px}.adminrow input{flex:1;width:0}.adminrow button{border-color:#8d7330;color:#e5c65c}@keyframes jackflash{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.8);transform:scale(1.04)}}@keyframes jackpot{50%{transform:scale(1.025);filter:brightness(1.7)}}@keyframes reelpulse{50%{filter:blur(1px);transform:translateY(2px)}}.modebar{margin:0 0 10px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.1em;color:#a8b4aa}.modebar.jp{color:#ffe57b;text-shadow:0 0 10px #d4af37}
+.jackpot-overlay{display:none;position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#ffe987 0%,#d49c19 18%,#210c27 55%,#020202 100%);color:#fff4a8;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:clamp(42px,13vw,86px);font-weight:1000;font-style:italic;text-shadow:0 0 12px #fff,0 0 35px #ffb300,0 0 70px #f20;animation:jackflash .18s infinite alternate}.jackpot-overlay span{font-size:clamp(32px,9vw,64px);margin-top:20px}.jackpot-overlay.show{display:flex}.slotfx{margin:0 0 10px;text-align:center;padding:10px;border:1px solid #6e5620;border-radius:9px;color:#f5d66f;background:linear-gradient(90deg,#101712,#33270c,#101712);font-weight:900;letter-spacing:.12em;text-shadow:0 0 12px #d4af37}.machine.jackpot{animation:jackpot .45s ease-in-out 4;border-color:#ffe57b;box-shadow:0 0 28px #d4af37}.reel.spinning{animation:reelpulse .16s linear infinite}.admin{margin-top:20px;padding:12px;border:1px solid #39453c;border-radius:10px;background:#080d0a}.admin label{display:block;font-size:12px;color:#aab6a8;margin-bottom:8px}.adminrow{display:flex;gap:8px}.adminrow input{flex:1;width:0}.adminrow button{border-color:#8d7330;color:#e5c65c}@keyframes jackflash{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.8);transform:scale(1.04)}}@keyframes jackpot{50%{transform:scale(1.025);filter:brightness(1.7)}}@keyframes reelpulse{50%{filter:blur(1px);transform:translateY(2px)}}.modebar{margin:0 0 10px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.1em;color:#a8b4aa}.modebar.jp{color:#ffe57b;text-shadow:0 0 10px #d4af37}
 .jpstats{display:none;gap:8px;margin:0 0 10px}.jpstats.show{display:flex}.jpstats div,.lastresult{border:1px solid var(--gold);border-radius:9px;background:#201807;padding:8px;text-align:center}.jpstats div{flex:1}.jpstats b{display:block;font-size:24px;color:#ffe57b;overflow-wrap:anywhere}
 .lastresult{margin-top:10px;font-size:13px;line-height:1.7;color:#f5d66f}.lastresult[hidden]{display:none}
 .card.jpmode{border-color:var(--gold);box-shadow:0 0 24px #d4af3766}
@@ -45,20 +45,74 @@ nav{flex-wrap:wrap}
 .bed{width:100%;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:14px;border:2px solid var(--bedc,#8b6b45);background:#21170d}.bed .ic{font-size:72px}.bed.sleep{background:#0d1230;box-shadow:0 0 24px #6a7cff66}
 .item{display:flex;align-items:center;gap:10px;padding:10px;margin:8px 0;border:1px solid var(--line);border-radius:10px;background:#07100b}.item .ic{font-size:30px;border-bottom:4px solid var(--bedc,#8b6b45)}.item .nm{flex:1;min-width:0}.item b{display:block;color:var(--gold)}
 .up{color:#6fdc8c}.down{color:#ff9c8f}.hist{list-style:none;padding:0;margin:12px 0 0;font-size:13px}.hist li{display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid #26352d}
-.code-overlay{position:fixed;inset:0;z-index:120;background:#020303f2;display:flex;align-items:center;justify-content:center;padding:20px}.code-overlay input{width:100%;text-align:center}
-.code-overlay[hidden]{display:none}
-.notice{position:fixed;left:16px;right:16px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:110;max-width:520px;margin:auto;padding:12px;border:1px solid #ff9c8f;border-radius:10px;background:#2a1210;color:#ffd5cf;font-size:14px}.notice[hidden],.code-overlay[hidden]{display:none}
+body.mdopen{overflow:hidden}body.mdopen #sndbtn{display:none}
+#medal.panel.on{display:flex;flex-direction:column;position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;z-index:60;background:#0a0612;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#medal button{-webkit-tap-highlight-color:transparent}
+#mdtop,#mdbottom{flex:1 1 0;min-height:0;position:relative;display:flex;flex-direction:column}
+#mdtop{padding-top:env(safe-area-inset-top);border-bottom:4px solid var(--gold);box-shadow:0 4px 14px #d4af3766;z-index:2;background:#101828}
+.mdhud{display:grid;grid-template-columns:repeat(5,1fr) 38px;gap:3px;padding:4px 5px 2px;align-items:stretch}.mdhud div{background:#07100b;border:1px solid #31413b;border-radius:7px;text-align:center;min-width:0;padding:1px}.mdhud small{display:block;font-size:9px;letter-spacing:0;white-space:nowrap}.mdhud b{display:block;font-size:13px;color:var(--gold);font-variant-numeric:tabular-nums;overflow:hidden}.mdhud button{padding:0;font-size:18px}
+.mdline{display:flex;gap:6px;align-items:center;padding:0 6px 3px;font-size:11px;white-space:nowrap}#mdwhere{flex:1;overflow:hidden;text-overflow:ellipsis}.mdline .gauge{width:56px;height:9px;margin:0}.momo i{background:linear-gradient(90deg,#ffb1c1,#ff5f87)}
+.mdmapwrap{flex:1;min-height:0;position:relative}#mdboard{position:absolute;inset:0;width:100%;height:100%;display:block}
+#mdmsg{position:absolute;left:78px;right:36px;bottom:60px;min-height:0;padding:5px 8px;font-size:11px;line-height:1.4;background:#07100bd9;pointer-events:none}
+.mdacts{position:absolute;left:80px;right:36px;bottom:6px;display:flex;gap:5px}.mdacts button{padding:6px;min-height:48px;font-size:12px}#mdthrow{flex:1;font-size:16px}#mdbombi{background:#4a2457}
+#mdstage{position:absolute;inset:0;z-index:5;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(8px + env(safe-area-inset-top)) 12px 12px;background:#171307f7}#mdstage[hidden]{display:none}#mdstage h3{margin:0 0 6px;color:var(--gold);font-size:15px;text-align:center}
+#mdfield{flex:1;min-height:0;width:100%;display:block;touch-action:none;cursor:pointer}
+.mddock{display:flex;gap:6px;align-items:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:linear-gradient(#3a2606,#160e02);border-top:2px solid var(--gold)}
+.mddock button{width:50px;height:48px;padding:0;font-size:20px;flex:none;touch-action:none}.mddock #mdinsert{width:58px;font-size:12px;background:#a8222f;border-color:var(--gold)}
+#mdrail{flex:1;position:relative;height:48px;border-radius:24px;background:#050302;border:1px solid #8d7330;touch-action:none;cursor:ew-resize}#mdrail::before{content:'';position:absolute;left:28px;right:28px;top:22px;height:3px;background:repeating-linear-gradient(90deg,#d4af37 0 6px,transparent 6px 12px)}
+#mdknob{position:absolute;top:1px;left:calc(50% - 28px);width:56px;height:44px;border-radius:22px;display:grid;place-items:center;font-size:14px;font-weight:900;color:#2a1500;background:radial-gradient(circle at 35% 28%,#fff7c9,#e0ac28 60%,#8a5d0a);box-shadow:0 3px 6px #000;pointer-events:none}#mdrail.drag #mdknob{filter:brightness(1.25)}
+#mdmenu{position:absolute;inset:0;z-index:10;overflow-y:auto;padding:calc(12px + env(safe-area-inset-top)) 14px calc(20px + env(safe-area-inset-bottom));background:#0c1210}#mdmenu[hidden]{display:none}#mdboost,#mdlog{white-space:pre-line}#mdex{user-select:text;-webkit-user-select:text}
+@media(max-height:650px){#mdmsg{left:6px;right:36px;bottom:auto;top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mdacts{left:6px}.mdacts button{min-height:42px}}
+.mdnote{margin:6px 0;font-size:12px;line-height:1.5;color:#c9d8cb}
+#mdgame .betrow{margin:8px 0}#mdgame .msg{margin:6px 0;padding:8px;font-size:13px}#mdgame .spinbtn{min-height:44px}
+.dgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:6px auto;width:100%;max-width:max(230px,calc(50vh - 150px))}.dgrid button{padding:0;aspect-ratio:1;font-size:17px;min-width:0}.dgrid button.open{background:var(--gold);color:#171205;opacity:1}.dgrid.road button:disabled{opacity:.85}.dgrid.road{max-width:max(220px,calc(50vh - 170px))}.dgrid button.can{border:2px solid #ffe57b;background:#3b3410;box-shadow:0 0 8px #d4af37}.dgrid.cards{grid-template-columns:repeat(5,1fr);max-width:max(240px,calc(50vh - 150px))}.dgrid.cards button.mine{background:#1c7a3e;opacity:1}.dgrid.cards button.foe{background:#7a2a2a;opacity:1}.dgrid.chest{grid-template-columns:repeat(3,1fr);max-width:max(210px,calc(50vh - 160px))}
+.goddess{text-align:center;padding:4px;border-radius:12px;background:radial-gradient(circle,#fff6c855,#4a2a6a66 60%,transparent)}.gd{font-size:34px;line-height:1.2;animation:bobg 1.6s ease-in-out infinite}@keyframes bobg{50%{transform:translateY(-6px)}}.orbs{display:flex;justify-content:center;gap:60px;height:52px;align-items:center}.orb{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:900 24px Georgia,serif;color:#2a1500;background:radial-gradient(circle,#fff,#ffd23a);box-shadow:0 0 22px #ffe57b}.orb.l{animation:ml 1.4s ease-in infinite alternate}.orb.r{animation:mr 1.4s ease-in infinite alternate}@keyframes ml{to{transform:translateX(53px)}}@keyframes mr{to{transform:translateX(-53px)}}.orb.final{animation:pop .7s}
+.mdreel{font:900 40px Georgia,serif;text-align:center;padding:18px;background:#f1e7c6;color:#16120a;border-radius:10px}
+.mdchips{display:flex;flex-wrap:wrap;gap:6px}.mdchips span{padding:6px 8px;border:1px solid #52645a;border-radius:8px;font-size:12px}.mdchips span.hit{background:var(--gold);color:#171205}.mdchips span.now{border:2px solid #ffe57b}
+.mdtrack{display:flex;align-items:center;gap:8px;font-size:12px;margin:8px 0}.mdtrack span{width:110px}.mdtrack .bar{flex:1;height:12px;border:1px solid #52645a;border-radius:6px;overflow:hidden}.mdtrack i{display:block;height:100%;background:var(--gold)}.mdtrack b{width:62px;text-align:right}
+.pond{position:relative;height:max(170px,calc(50vh - 150px));border-radius:12px;background:linear-gradient(#1d6c99,#082338);overflow:hidden;touch-action:none}.pond button{position:absolute;padding:0;border:0;background:none;width:48px;height:48px;line-height:1}.pond button.gold{filter:sepia(1) saturate(7) drop-shadow(0 0 6px #ffd23a)}
+.propcard{max-width:340px;margin:auto;border-radius:12px;overflow:hidden;border:3px solid var(--kc,#2f9e55);background:#fffaf0;color:#17120a}.propcard .pname{background:var(--kc,#2f9e55);color:#fff;font-weight:900;font-size:19px;text-align:center;padding:8px}.pkind{text-align:center;font-size:12px;padding:4px}.prow2{display:flex;justify-content:space-between;gap:8px;padding:6px 12px;border-top:1px dashed #b9ab8c;font-size:13px}
+.k_food{--kc:#d9632a}.k_factory{--kc:#5b6b7d}.k_tour{--kc:#1d8fc4}.k_shop{--kc:#b8368c}.k_special{--kc:#a97c08}
+.getcard{max-width:250px;margin:4px auto 10px;padding:12px;text-align:center;border-radius:14px;border:4px solid #e8b21e;background:linear-gradient(160deg,#fffdf2,#ffe9a8);color:#2a1d00;animation:pop .5s}.getcard small{color:#6b5000}.getcard .cname{font-size:21px;font-weight:900;margin:8px 0}.getcard p{margin:6px 0;font-size:13px}.getcard .cinfo{border-top:1px dashed #a8861f;padding-top:8px}
+@media(prefers-reduced-motion:reduce){.gd,.orb,.getcard{animation:none!important}}
 #sndbtn{position:fixed;right:10px;bottom:10px;z-index:50;width:44px;height:44px;border-radius:50%;padding:0;font-size:20px}
-.worldmap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}.worldtile{min-height:50px;display:grid;place-items:center;text-align:center;border:1px solid #31413b;border-radius:8px;background:#07100b;font-size:11px;padding:4px}.worldtile.current{border:2px solid #ffe57b;background:#30240b}.worldtile.dest{border-color:#66d9ff;color:#a8eaff}.worldtile.visited{background:#123d2b}.worldtile small{font-size:10px}#pcv{display:block;width:100%;max-width:420px;margin:12px auto;border:2px solid var(--gold);border-radius:12px;touch-action:manipulation}#pmsg{white-space:pre-line}
 </style>
 </head>
 <body><div class="app">
 <header><div><div class="brand">VENICE CASINO</div><div class="muted">HOUSE LIMIT ∞</div></div><div class="bank"><span class="chips" id="balance">1,000</span><small> CHIPS</small><span class="debtline" id="debttop">借金 0</span></div><button class="reset" id="borrow">借金する +500</button></header>
 <div class="life"><div class="row"><span id="clock">1日目 07:00</span><span>ストレス <b id="stressv">0.00</b> / 100</span></div><div class="gauge" id="gauge" role="meter" aria-label="ストレス" aria-valuemin="0" aria-valuemax="100"><i id="stressbar"></i></div><div class="row muted"><span id="recov">回復 毎秒0.00</span><span id="sleepst">起きています</span></div><div class="down" id="maxwarn" role="alert" hidden>⚠️ ストレスMAX！毎秒10万チップが消えます</div></div>
-<nav><button class="on" data-tab="coin">COIN TOSS</button><button data-tab="slot">SKILL SLOT</button><button data-tab='games'>テーブルゲーム</button><button data-tab="dbl">左右ダブル</button><button data-tab="bankp">銀行</button><button data-tab="donate">寄付</button><button data-tab='pet'>ペットショップ</button><button data-tab="rank">ランキング</button><button data-tab="home">家</button><button data-tab="shop">ショップ</button><button data-tab="stock">株</button><button data-tab="pusher">桃鉄プッシャー</button></nav>
+<nav><button class="on" data-tab="coin">COIN TOSS</button><button data-tab="slot">SKILL SLOT</button><button data-tab="medal">メダルゲーム</button><button data-tab='games'>テーブルゲーム</button><button data-tab="dbl">左右ダブル</button><button data-tab="bankp">銀行</button><button data-tab="donate">寄付</button><button data-tab='pet'>ペットショップ</button><button data-tab="rank">ランキング</button><button data-tab="home">家</button><button data-tab="shop">ショップ</button><button data-tab="stock">株</button></nav>
 <section class="panel on" id="coin"><div class="card"><h2>COIN TOSS — 2倍</h2><div class="coinstage"><div class="coin" id="coinpic"><div class="face">表</div><div class="face back">裏</div></div></div><div class="betrow"><input id="coinbet" type="number" value="50" min="10" step="10"><button class="chipbtn" data-add="coinbet" data-value="50">+50</button><button class="chipbtn" data-add="coinbet" data-value="500">+500</button></div><div class="pickrow"><button data-side="表">表に賭ける</button><button data-side="裏">裏に賭ける</button></div><div class="msg" id="coinmsg">賭ける面を選んでコインを投げよう</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>表か裏を選んで賭けます。当たると賭け金の2倍が戻ります（確率は1/2）。</p></details></div></section>
 <section class="panel" id="slot"><div class="card"><h2>SKILL SLOT — 目押し</h2><div class="modebar" id="modebar">普通モード</div><div class="slotfx" id="slotfx" aria-live="polite">🎰 READY</div><div class="jpstats" id="jpstats"><div><small>連チャン回数</small><b id="jpchain">0</b></div><div><small>JP中の獲得コイン</small><b id="jpgain">0</b></div></div><div class="machine"><div class="reels"><div class="reel" id="r0">🍒</div><div class="reel" id="r1">7️⃣</div><div class="reel" id="r2">💎</div></div><div class="stoprow"><button data-stop="0" disabled>STOP</button><button data-stop="1" disabled>STOP</button><button data-stop="2" disabled>STOP</button></div><button class="spinbtn" id="spin">SPIN</button></div><div class="betrow"><input id="slotbet" type="number" value="50" min="10" step="10"><button class="chipbtn" data-add="slotbet" data-value="50">+50</button><button class="chipbtn" data-add="slotbet" data-value="500">+500</button></div><div class="msg" id="slotmsg">SPINして、狙った位置でSTOP！</div><div class="lastresult" id="lastresult" hidden></div><table class="pay"><tr><td>3つ揃い（JACKPOT突入・継続）</td><td>1〜10x</td></tr><tr><td>いずれか2つ揃い</td><td>2x / 3x</td></tr><tr><td>JACKPOT中の3つ揃い確率</td><td>83%</td></tr></table><details class='rule' style='margin-top:15px'><summary>ルール説明</summary><p>SPINで回して、STOPを3回押すと結果が決まります。3つ揃うとJACKPOT突入で1〜10倍。突入中は3つ揃いの確率が83%で連チャン、外れると終了。2つ揃いは2倍か3倍。普通モードの3つ揃いは約1.5%、80回目は天井で確定です。</p></details></div></section>
 
+<section class="panel" id="medal">
+<div id="mdtop">
+<div class="mdhud"><div><small>所持メダル</small><b id="md_medals">0</b></div><div><small>払い出し待ち</small><b id="md_queue">0</b></div><div><small>ボール</small><b id="md_balls">0</b></div><div><small>大当たり貯金</small><b id="md_saving">0</b></div><div><small>チップ</small><b id="md_chips">0</b></div><button id="mdopen" aria-label="メニュー">☰</button></div>
+<div class="mdline"><span id="mdwhere"></span><span>🍑<span id="md_gaugetxt"></span></span><div class="gauge momo"><i id="md_gauge"></i></div></div>
+<div class="mdmapwrap"><canvas id="mdboard" aria-label="すごろくマップ"></canvas><div class="msg" id="mdmsg" aria-live="polite"></div><div class="mdacts"><button class="spinbtn" id="mdthrow">🎲 サイコロを振る</button><button id="mdbombi" hidden>👿 ボンビー<br>カード使用</button><button id="mdbuy">ボール購入<br>5メダル</button></div></div>
+<div id="mdstage" hidden><div id="mdgame"></div></div>
+</div>
+<div id="mdbottom">
+<canvas id="mdfield" aria-label="メダルプッシャー。タップでメダルを発射"></canvas>
+<div class="mddock"><button id="mdleft" aria-label="発射位置を左へ（長押し）">◀</button><div id="mdrail" role="slider" tabindex="0" aria-label="発射位置" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span id="mdknob">⇔</span></div><button id="mdright" aria-label="発射位置を右へ（長押し）">▶</button><button id="mdinsert">発射</button></div>
+</div>
+<div id="mdmenu" hidden>
+<div class="betrow"><button class="main reset" id="mdshut">ゲームに戻る</button><button class="main" id="mdexit">カジノへ戻る</button></div>
+<h3 class="sub">交換（100チップ＝1メダル）</h3><div class="betrow"><input id="mdex" type="number" inputmode="numeric" value="10" min="1" step="1" aria-label="メダル枚数"><span class="muted">枚</span></div><div class="betrow"><button class="main" id="mdtomedal">チップ→メダル</button><button class="main" id="mdtochip">メダル→チップ</button><button class="main" id="mdexall">全メダルをチップへ</button></div>
+<div class="betrow"><button class="main" id="mdsound">音</button></div>
+<h3 class="sub">状況</h3><div class="mdnote" id="mdboost"></div>
+<details class="rule"><summary>ルール説明</summary>
+<p><b>操作</b>：下の丸い部品を指で左右にドラッグするか、◀▶を長押しして発射位置を決め、プッシャー画面をタップ（または「発射」）でメダルを1枚打ち出します。</p>
+<p><b>プッシャー</b>：上段から落ちたメダルは下段にたまります。手前の払い出し口に落ちた枚数だけ所持メダルになります。このタブを開いている間だけ動きます。</p>
+<p><b>進行</b>：サイコロ（ボール1個）を振ってマスを進みます。目的地は通り過ぎても到着です。</p>
+<p><b>マス</b>：緑=物件（購入。8個で決算）／黄=カード／青=お金10〜100枚／橙=大当たり貯金10・20・50枚／紫=ボール1〜3個／黒紫=ボンビーカード（所持中ならメダル50枚）／桃=スロット0〜300枚／青緑=リアルカード</p>
+<p><b>桃ゲージ</b>：払い出し口に10枚入るごとに1段階。10段階で抽選。</p>
+<p><b>目的地ボーナス</b>：36枚のパネルをめくり、重複しない数字を4つ集めると、女神が残り2つを合体。出た数字でクリア：500枚＋大当たり貯金＋ボンビーカード（所持中なら50枚）。</p>
+<p><b>決算</b>：8物件の収益の合計。抽選した1種類の分だけ倍率（1〜3種類は4倍、4〜5種類は3倍、6種類は4倍）。</p>
+<p><b>ボンビー</b>：道つなぎ300枚／キング1500＋500枚／魚釣り（後半50%で2倍）／ポコン750枚（ぴったり+500枚）／世界旅行（都市配当、パリ到着で大当たり確定、NY到着で+300枚）／カード合わせ（福袋＋100枚）。成功時は大当たり貯金も加算。失敗はゲーム中の配当のみ。</p></details>
+<h3 class="sub">履歴</h3><div class="mdnote" id="mdlog"></div>
+</div>
+</section>
 <section class="panel" id="dbl"><div class="card"><h2>左右ダブルアップ</h2>
 <details class="rule"><summary>ルール説明</summary><p>右か左を選び、当たれば賭け金が2倍（当たる確率は50%）。当たるたびに「続ける」か「やめて受け取る」を選べます。外れると全部なくなります。受け取るまでの金額は純資産に入りません。</p></details>
 <div class="dblpot"><small id="dblstreak">0連勝</small><b id="dblpot">0</b><small>現在の賭け金</small></div>
@@ -72,12 +126,12 @@ nav{flex-wrap:wrap}
 <div class="betrow"><input id="donamt" type="number" inputmode="numeric" value="500" min="1" step="100" aria-label="金額"><button class="chipbtn" data-add="donamt" data-value="500">+500</button></div>
 <div class="betrow"><button class="main" id="boxput" disabled>寄付する</button><button class="main" id="boxtake" disabled>受け取る</button><button class="main" id="boxall" disabled>全部受け取る</button></div>
 <div class="msg" id="boxmsg" aria-live="polite">ランキングタブで接続すると使えます</div></div></section>
-<section class="panel" id="bankp"><div class="card"><h2>VENICE BANK — 返済は2倍</h2>
-<div class="stats"><div><small>手持ち</small><b id="s_wallet"></b></div><div><small>預金</small><b id="s_dep"></b></div><div class="debt"><small>借金</small><b id="s_debt"></b></div><div><small>純資産（手持ち＋預金＋株−借金）</small><b id="s_net"></b></div></div>
+<section class="panel" id="bankp"><div class="card"><h2>VENICE BANK — 利子なし</h2>
+<div class="stats"><div><small>手持ち</small><b id="s_wallet"></b></div><div><small>預金</small><b id="s_dep"></b></div><div class="debt"><small>借金</small><b id="s_debt"></b></div><div><small>純資産（手持ち＋預金＋株＋メダル−借金）</small><b id="s_net"></b></div></div>
 <div class="betrow"><input id="bankamt" type="number" inputmode="numeric" value="500" min="1" step="100" aria-label="金額"><button class="chipbtn" data-add="bankamt" data-value="500">+500</button></div>
 <h3 class="sub">借金</h3><div class="betrow"><button class="main" data-bank="borrow">借りる</button><button class="main" data-bank="repay">返す</button><button class="main" data-bank="repayall">返せるだけ返す</button></div>
 <h3 class="sub">預金</h3><div class="betrow"><button class="main" data-bank="deposit">預ける</button><button class="main" data-bank="withdraw">引き出す</button></div>
-<div class="msg" id="bankmsg" aria-live="polite">借りた金額の2倍が借金になります（借金は10万まで）</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>借金は借りた金額の2倍になります（500借りると借金1,000）。借金は10万まで借りられます（一度に借りられるのは最大5万）。借金が10万を超えると、データが全部消えます（株の倒産で増える100万も対象です）。預金に利子はありません。純資産＝手持ち＋預金＋株の価値−借金で、ランキングの順位になります。</p></details>
+<div class="msg" id="bankmsg" aria-live="polite">利子はかかりません</div><details class='rule' style='margin-top:12px'><summary>ルール説明</summary><p>借金も預金も利子はありません。純資産＝手持ち＋預金＋株の価値＋メダル（1枚100チップ）−借金で、ランキングの順位になります。</p></details>
 <h3 class="sub">データ</h3><div class="betrow"><button class="main" id="wipe">最初からやり直す</button></div></div></section>
 <section class='panel' id='games'><div class='card'><h2>TABLE GAMES</h2><div class='betrow ranktabs'><button class='on' data-g='bj'>ブラックジャック</button><button data-g='rl'>ルーレット</button><button data-g='ch'>チンチロ</button><button data-g='hr'>競馬</button><button data-g='jk'>ジャンケン</button></div>
 <div class='gp on' id='g_bj'><details class='rule'><summary>ルール説明</summary><p>カードの合計を21に近づける勝負。21を超えるとバースト（負け）。Aは1か11、J・Q・Kは10。ディーラーは17以上になるまで引きます。勝ちは賭け金の2倍、最初の2枚で21（ブラックジャック）は2.5倍、引き分けは返金。ダブルは賭け金を倍にして1枚だけ引いて勝負。途中でページを閉じると賭け金は戻りません。</p></details><div class='hand'><small>ディーラー</small><div id='bjd'></div></div><div class='hand'><small>あなた</small><div id='bjp'></div></div><div class='betrow'><input id='bjbet' type='number' value='50' min='10' step='10'><button class='chipbtn' data-add='bjbet' data-value='50'>+50</button><button class='chipbtn' data-add='bjbet' data-value='500'>+500</button></div><div class='betrow'><button class='main' id='bjdeal'>ディール</button><button class='main' id='bjhit'>ヒット</button><button class='main' id='bjstand'>スタンド</button><button class='main' id='bjdbl'>ダブル</button></div><div class='msg' id='bjmsg'>賭け金を決めてディール</div></div>
@@ -86,57 +140,46 @@ nav{flex-wrap:wrap}
 <div class='gp' id='g_hr'><details class='rule'><summary>ルール説明</summary><p>6頭から1頭を選んで賭けます。選んだ馬が1着なら、賭け金×表示オッズが戻ります。人気馬ほどオッズが低く、穴馬ほど高配当。</p></details><div id='hlanes'></div><div class='betrow hpick' id='hpick'></div><div class='betrow'><input id='hbet' type='number' value='50' min='10' step='10'><button class='chipbtn' data-add='hbet' data-value='50'>+50</button><button class='chipbtn' data-add='hbet' data-value='500'>+500</button></div><button class='spinbtn' id='hgo'>スタート</button><div class='msg' id='hmsg' style='margin-top:10px'>馬を選んでスタート</div></div>
 <div class='gp' id='g_jk'><details class='rule'><summary>ルール説明</summary><p>手を選んで勝負。勝つと賭け金の2倍、あいこは返金、負けは賭け金がなくなります。勝ち・あいこ・負けは3分の1ずつです。</p></details><div class='hand'><small>相手</small><div id='jkcpu'>—</div></div><div class='hand'><small>あなた</small><div id='jkme'>—</div></div><div class='betrow'><input id='jkbet' type='number' value='50' min='10' step='10' aria-label='賭け金'><button class='chipbtn' data-add='jkbet' data-value='50'>+50</button><button class='chipbtn' data-add='jkbet' data-value='500'>+500</button></div><div class='betrow big'><button data-jk='0'>✊ グー</button><button data-jk='1'>✌️ チョキ</button><button data-jk='2'>✋ パー</button></div><div class='msg' id='jkmsg' aria-live='polite'>賭けて手を選ぼう</div></div>
 </div></section>
-<section class='panel' id='pet'><div class='card'><h2>PET SHOP — ペットショップ</h2><details class='rule'><summary>ルール説明</summary><p>たまごを買うとペットが生まれます（100万=ネコ・イヌ 10〜100kg、1億=ドラゴン 50〜9999kg）。大きいほど出にくく、体重に応じて絵も大きくなります。お家5匹・お庭5匹まで、あふれたらバックパックへ。出荷するとペットは消えます（チップは増えません）。ペットのランキングは、これまでに出した一番大きい子の体重です。</p></details><div class='egggrid'><div class='eggcard'><div class='ic'>🥚</div><b>ふしぎなたまご</b><small>100万チップ</small><div class='odds' id='odds0'></div><button id='buy0'></button></div><div class='eggcard dg'><div class='ic'>🥚</div><b>ドラゴンのたまご</b><small>1億チップ</small><div class='odds' id='odds1'></div><button id='buy1'></button></div></div><div class='hatch' id='hatch'>たまごを買うとここで孵化します</div><div class='msg' id='petmsg'>たまごを買ってペットをお迎えしよう</div><div class='area house'><h3><span>🏠 ペットのお家</span><span id='housecnt'></span></h3><div class='slots' id='houseslots'></div></div><div class='area garden'><h3><span>🌳 お庭</span><span id='gardencnt'></span></h3><div class='slots' id='gardenslots'></div></div><div class='area'><h3><span>🎒 バックパック</span><span id='packcnt'></span></h3><div class='betrow'><button class='main' id='shipall'>バックパックを全部出荷</button></div><div class='pack' id='packlist'></div></div></div></section>
+<section class='panel' id='pet'><div class='card'><h2>PET SHOP — ペットショップ</h2><details class='rule'><summary>ルール説明</summary><p>たまごを買うとペットが生まれます（1億=ネコ・イヌ 10〜100kg、1兆=ドラゴン 50〜9999kg）。大きいほど出にくく、体重に応じて絵も大きくなります。お家5匹・お庭5匹まで、あふれたらバックパックへ。出荷するとペットは消えます（チップは増えません）。ペットのランキングは、これまでに出した一番大きい子の体重です。</p></details><div class='egggrid'><div class='eggcard'><div class='ic'>🥚</div><b>ふしぎなたまご</b><small>1億チップ</small><div class='odds' id='odds0'></div><button id='buy0'></button></div><div class='eggcard dg'><div class='ic'>🥚</div><b>ドラゴンのたまご</b><small>1兆チップ</small><div class='odds' id='odds1'></div><button id='buy1'></button></div></div><div class='hatch' id='hatch'>たまごを買うとここで孵化します</div><div class='msg' id='petmsg'>たまごを買ってペットをお迎えしよう</div><div class='area house'><h3><span>🏠 ペットのお家</span><span id='housecnt'></span></h3><div class='slots' id='houseslots'></div></div><div class='area garden'><h3><span>🌳 お庭</span><span id='gardencnt'></span></h3><div class='slots' id='gardenslots'></div></div><div class='area'><h3><span>🎒 バックパック</span><span id='packcnt'></span></h3><div class='betrow'><button class='main' id='shipall'>バックパックを全部出荷</button></div><div class='pack' id='packlist'></div></div></div></section>
 <section class="panel" id="home"><div class="card"><h2>MY HOME — 家</h2>
 <details class="rule"><summary>ルール説明</summary><p>カジノで1回負けるとストレスが1増えます（最大100）。100のままだと、毎秒10万チップが手持ちから消えます（足りない分は預金から）。ベッドをタップすると寝て回復し、もう一度タップするか別のタブに移ると起きます。お家とお庭に出したペットは、どの画面でも自動でストレスを減らします。時間は現実の1秒がゲーム内の1分で、ページを閉じている間は進みません。</p></details>
 <button class="bed" id="bedbtn"><span class="ic" id="bedic">🛏️</span><b id="bedname"></b><span id="bedhint"></span></button></div></section>
-<section class="panel" id="shop"><div class="card"><h2>SHOP — ショップ</h2><div class="msg" id="shopmsg" aria-live="polite">買ったベッドは家に自動で反映されます</div><h3 class="sub">ベッド</h3><div id="bedlist"></div><h3 class="sub">知名度</h3>
-<div class="stats" style="margin-top:12px"><div><small>知名度</small><b id="famecnt">0人</b></div><div><small>毎秒の利益</small><b id="fameinc">+0</b></div></div>
-<div class="muted">1人10万チップ。1人につき毎秒100チップ（ページを開いている間）</div>
-<div class="betrow"><button class="main" data-fame="1">1人買う</button><button class="main" data-fame="10">10人買う</button><button class="main" data-fame="max">買えるだけ</button></div><div class="msg" id="famemsg" aria-live="polite">知名度を上げると利益が増えます</div></div></section>
+<section class="panel" id="shop"><div class="card"><h2>SHOP — ショップ</h2><div class="msg" id="shopmsg" aria-live="polite">買ったベッドは家に自動で反映されます</div><h3 class="sub">ベッド</h3><div id="bedlist"></div></div></section>
 <section class="panel" id="stock"><div class="card"><h2>STOCK — 株</h2>
-<details class="rule"><summary>ルール説明</summary><p>株価は現実の2分ごとに変わります。上がる確率50%（＋200〜2,000）、下がる確率50%（−200〜2,000）で、大きい変化ほど出にくくなります。10以下になると倒産し、1,000で再上場します。倒産したとき株を持っていると、持ち株が0になり、借金が100万増えます（借金が10万を超えるのでデータが全部消えます）。株ではストレスは増えません。</p></details>
+<details class="rule"><summary>ルール説明</summary><p>株価は現実の2分ごとに変わります。上がる確率40%（＋10〜1,000）、下がる確率60%（−20〜1,200）で、大きい変化ほど出にくくなります。10以下になると倒産し、1,000で再上場します。倒産したとき株を持っていると、持ち株が0になり、借金が100万増えます。株ではストレスは増えません。</p></details>
 <div class="stats"><div><small>現在の株価</small><b id="stprice"></b></div><div><small>次の変動まで</small><b id="stnext"></b></div><div><small>持ち株</small><b id="stheld"></b></div><div><small>持ち株の価値</small><b id="stvalue"></b></div></div>
 <div class="betrow"><input id="stqty" type="number" inputmode="numeric" value="1" min="1" step="1" aria-label="株数"><span class="muted">株</span></div>
 <div class="betrow"><button class="main" id="stbuy">買う</button><button class="main" id="stsell">売る</button></div><div class="betrow"><button class="main" id="stbuyall">買えるだけ買う</button><button class="main" id="stsellall">全部売る</button></div>
 <div class="msg" id="stmsg" aria-live="polite">安いときに買って、高いときに売ろう</div><ul class="hist" id="sthist"></ul></div></section>
 <section class="panel" id="rank"><div class="card"><h2>RANKING</h2><div class='betrow ranktabs'><button class='on' data-rt='net'>純資産</button><button data-rt='pet'>ペットの大きさ</button></div>
-<div class="msg" id="rankmsg" aria-live="polite">秘密のコードを入れると使えます</div>
-<details class="rule" id="netbox"><summary>みんなと接続する設定</summary><p>2台とも同じ秘密のコードを入れてください。</p>
-<div class="betrow" hidden><input id="fburl" type="url" class="wide" placeholder="データベースのURL（https://…）" aria-label="データベースのURL" autocapitalize="off" autocomplete="off"></div>
-<div class="betrow"><input id="fbkey" class="wide" placeholder="秘密のコード（半角英数字12文字以上）" aria-label="秘密のコード" autocapitalize="off" autocomplete="off" maxlength="64"></div>
+<div class="msg" id="rankmsg" aria-live="polite">下の「接続する設定」を入力すると使えます</div>
+<details class="rule" id="netbox"><summary>みんなと接続する設定</summary><p>2台とも同じURLと同じ合言葉を入れてください。</p>
+<div class="betrow"><input id="fburl" type="url" class="wide" placeholder="データベースのURL（https://…）" aria-label="データベースのURL" autocapitalize="off" autocomplete="off"></div>
+<div class="betrow"><input id="fbkey" class="wide" placeholder="合言葉（半角英数字12文字以上）" aria-label="合言葉" autocapitalize="off" autocomplete="off" maxlength="64"></div>
 <div class="betrow"><button class="main" id="fbsave">保存して接続</button></div><div class="betrow"><button class="main" id="fbshare" hidden>自動接続リンクをコピー</button></div><input id="fblink" class="wide" readonly hidden aria-label="自動接続リンク"></details>
 <div id="rankform" hidden><div class="betrow"><input id="rankin" maxlength="12" placeholder="ニックネーム" aria-label="ニックネーム"><button id="rankjoin">登録</button></div></div>
 <ol class='ranklist' id='ranklist'></ol><ol class='ranklist' id='petranklist' hidden></ol><div class="muted">管理者モードを使ったデータは登録できません。「最初からやり直す」で解除されます。</div></div></section>
-<section class="panel" id="pusher"><div class="card"><h2>🌍 桃鉄ワールド風 メダルプッシャー</h2><div class="stats"><div><small>所持チップ</small><b id="pchips">0</b></div><div><small>落としたメダル</small><b id="pwon">0枚</b></div></div><details class="rule"><summary>ルール（100チップ＝1メダル）</summary><p>1メダル（100チップ）を投入。手前の中央に落ちたメダルは1枚＝100チップで戻る（左右の赤い溝はハズレ）。メダルは4%の確率でサイコロになり、落とすと世界を進む。🔵青マス＝2枚、🟡黄マス＝6枚が降ってくる。💀ボンビー駅はボンビーボールが出現し、落とすとボンビーゲーム（0〜50メダル）。目的地に着くと10〜20メダルが降ってくる。フィールド上のメダルは画面を閉じるとリセット。</p></details><canvas id="pcv" width="320" height="380"></canvas><div class="betrow"><button class="spinbtn" id="pshot">メダル投入（1メダル＝100チップ）</button></div><div class="worldmap" id="pmap"></div><div class="msg" id="pmsg">▼のタイミングで投入しよう。サイコロを落として世界を旅しよう！</div></div></section>
 <div class="admin"><label for="admincode">管理者コマンド（全ゲーム共通）</label><div class="adminrow"><input id="admincode" type="password" inputmode="numeric" maxlength="4" placeholder="コード入力"><button id="adminbtn">実行</button></div><div class="muted" id="adminmsg">コードを入力</div></div>
 </div>
-<div class="code-overlay" id="codeoverlay" role="dialog" aria-modal="true" aria-labelledby="codetitle" hidden><div class="endbox"><h3 id="codetitle">秘密のコード</h3><p>半角の英数字で12文字以上</p><input id="codein" aria-label="秘密のコード" maxlength="64" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"><p id="codemsg" aria-live="polite">2人で同じコードを入れてください</p><button id="codego">つなぐ</button><button id="codeskip">つながずに遊ぶ</button></div></div>
-<div class="notice" id="notice" role="alert" hidden></div><div class="code-overlay" id="eraseoverlay" role="alertdialog" aria-modal="true" aria-labelledby="erasetitle" hidden><div class="endbox"><h3 id="erasetitle">データ消去</h3><p>借金が10万を超えたので、データがすべて消えました</p><button id="eraseclose">最初から始める</button></div></div>
 <button id='sndbtn' aria-label='音のオン・オフ'>🔊</button><div class="jackpot-overlay" id="jackoverlay">JACKPOT!!!<span>🎉🎰✨🎉</span></div>
 <div class="end-overlay" id="endoverlay" role="dialog" aria-modal="true" aria-labelledby="endtitle"><div class="endbox"><h3 id="endtitle">連チャン終了</h3><p>最終連チャン回数<b id="endchain"></b></p><p>JP中の獲得コイン<b id="endgain"></b></p><button id="endclose">普通モードに戻る</button></div></div>
 <script>
 let balance=1000;const $=id=>document.getElementById(id);let debt=0,deposit=0,adminUsed=false,pending=null,nickname='',loaded=false;
 const SAVE_KEY='veniceCasinoSaveV1';
-function net(){return balance+deposit+shares*stockPrice-debt}
+function net(){return balance+deposit+shares*stockPrice+MG.medals()*MG.RULE.chipsPerMedal-debt}
 function show(){
  $('balance').textContent=balance.toLocaleString();$('debttop').textContent='借金 '+debt.toLocaleString();
  $('s_wallet').textContent=balance.toLocaleString();$('s_dep').textContent=deposit.toLocaleString();$('s_debt').textContent=debt.toLocaleString();$('s_net').textContent=net().toLocaleString();
  save();syncScore();
- if(loaded&&debt>DEBT_MAX&&!erasing){erasing=true;setTimeout(eraseByDebt,0)}
 }function bet(id){let n=Math.floor(Number($(id).value));return Number.isFinite(n)&&n>=10?n:0}function pay(id,n){if(!n||balance<n){$(id).textContent='チップが足りないよ。借りるボタンで追加！';return false}balance-=n;show();snd('bet');return true}function win(n,q){balance+=n;show();if(!q)snd('win')}
-const DEBT_RATE=2,DEBT_MAX=100000;
-function borrow(n){
- if(debt+n*DEBT_RATE>DEBT_MAX){const can=Math.max(0,Math.floor((DEBT_MAX-debt)/DEBT_RATE));notice(can?`借金は10万までです。今借りられるのは${can.toLocaleString()}チップまで`:'借金の上限（10万）なので借りられません');return false}
- balance+=n;debt+=n*DEBT_RATE;show();return true;
-}
+function borrow(n){balance+=n;debt+=n;show()}
 $('borrow').onclick=()=>borrow(500);
 function bankMessage(t){$('bankmsg').textContent=t}
 document.querySelectorAll('[data-bank]').forEach(b=>b.onclick=()=>{
  const act=b.dataset.bank,n=act==='repayall'?Math.min(balance,debt):Math.floor(Number($('bankamt').value)),f=n.toLocaleString();
  if(act==='repayall'&&n<=0)return bankMessage(debt?'返すための手持ちがありません':'借金はありません');
  if(!Number.isSafeInteger(n)||n<1||n>1e12)return bankMessage('1以上の金額を入力してください（上限1兆）');
- if(act==='borrow'){if(borrow(n))bankMessage(`${f}チップ借りました（借金は+${(n*DEBT_RATE).toLocaleString()}）`);return}
+ if(act==='borrow'){borrow(n);return bankMessage(`${f}チップ借りました`)}
  if(act==='repay'||act==='repayall'){
   if(n>debt)return bankMessage(debt?`借金は${debt.toLocaleString()}チップです。それ以下の金額にしてください`:'借金はありません');
   if(n>balance)return bankMessage('手持ちが足りません');
@@ -154,7 +197,7 @@ const symbols=['7️⃣','💎','⭐','🔔','🍒','🍋','BAR','🍀'];
 const NORMAL_TRIPLE_RATE=0.015; // 普通モードで3つ揃う確率（1.5%）
 const JACKPOT_TRIPLE_RATE=0.83; // ジャックポットモードで3つ揃う確率（83%）
 const ceilingSpin=80;
-let stopped=[true,true,true],reelFrame=0,reels=[],slotStake=0,adminGuaranteed=false,finalSymbols=[],spinCount=0,spinIsCeiling=false;
+let stopped=[true,true,true],timer,slotStake=0,adminGuaranteed=false,finalSymbols=[],spinCount=0,spinIsCeiling=false;
 let jackpotActive=false,jackpotChain=0,jackpotGain=0,fxTimers=[];
 function slotMessage(text,winState=false){$('slotmsg').className='msg'+(winState?' win':'');$('slotmsg').textContent=text}
 function randomSymbol(){return symbols[Math.floor(Math.random()*symbols.length)]}
@@ -204,37 +247,11 @@ function startSlot(){
  pending={symbols:finalSymbols,stake:n,ceiling:spinIsCeiling};save();
  stopped=[false,false,false];document.querySelectorAll('[data-stop]').forEach(b=>b.disabled=false);
  $('spin').disabled=true;$('slotfx').textContent=spinIsCeiling?'👑 CEILING SPIN!':'🎰 SPINNING...';
- startReels();
+ document.querySelectorAll('.reel').forEach(el=>el.classList.add('spinning'));
+ timer=setInterval(()=>{stopped.forEach((done,i)=>{if(!done)$('r'+i).textContent=randomSymbol()})},65);
  slotMessage(spinIsCeiling?'天井！この回は3つ揃い確定！':adminGuaranteed?'管理者モード：3つ揃い確定！リールを停止！':'リールを止めて！');
 }
 $('spin').onclick=startSlot;
-// 絵柄を上から下へ流す。止めると、判定済みの絵柄が上から降りてきて止まる
-const REEL_MS=220; // 絵柄1コマが流れる時間
-function startReels(){
- reels=[0,1,2].map(i=>{
-  const el=$('r'+i),cur=document.createElement('span'),next=document.createElement('span');
-  cur.textContent=el.textContent;next.textContent=randomSymbol();el.textContent='';el.append(next,cur);
-  next.style.transform='translateY(-100%)';
-  return {el,cur,next,pos:i*.3,queued:false,done:false};
- });
- let last=performance.now();
- const frame=now=>{
-  const step=Math.min(.9,Math.max(0,(now-last)/REEL_MS));last=now;
-  reels.forEach((r,i)=>{
-   if(r.done)return;r.pos+=step;
-   if(r.pos>=1){
-    r.pos-=1;
-    if(r.queued){r.done=true;r.el.textContent=finalSymbols[i];snd('tick');return}
-    r.cur.textContent=r.next.textContent;
-    if(stopped[i]){r.next.textContent=finalSymbols[i];r.queued=true}else r.next.textContent=randomSymbol();
-   }
-   r.cur.style.transform=`translateY(${r.pos*100}%)`;r.next.style.transform=`translateY(${(r.pos-1)*100}%)`;
-  });
-  if(reels.every(r=>r.done)){$('spin').disabled=false;settle();return}
-  reelFrame=requestAnimationFrame(frame);
- };
- reelFrame=requestAnimationFrame(frame);
-}
 // 停止後の表示絵柄（finalSymbols）だけで当たりを判定する
 function judge(){
  if(isTriple(finalSymbols)){
@@ -265,12 +282,17 @@ function settle(){
 }
 document.querySelectorAll('[data-stop]').forEach(b=>b.onclick=()=>{
  let i=+b.dataset.stop;if(stopped[i])return;stopped[i]=true;b.disabled=true;snd('tick');
+ $('r'+i).textContent=finalSymbols[i];$('r'+i).classList.remove('spinning');
+ if(stopped.every(Boolean)){
+  clearInterval(timer);$('spin').disabled=false;
+  settle();
+ }
 });
 $('adminbtn').onclick=()=>{let code=$('admincode').value;if(code==='4545'){adminGuaranteed=true;adminUsed=true;save();removeScore();$('adminmsg').textContent='管理者モード ON（全ゲーム必ず当たり）';$('adminmsg').style.color='#ffe58a';$('slotfx').textContent='🔓 ADMIN ON';}else if(code==='1919'){adminGuaranteed=false;$('adminmsg').textContent='管理者モード OFF';$('adminmsg').style.color='#aab6a8';$('slotfx').textContent='🔒 ADMIN OFF';save();}else{$('adminmsg').textContent='コードが違います';$('adminmsg').style.color='#d88'}$('admincode').value='';};
 // ---- 保存（この端末のブラウザ内） ----
 function save(){
  if(!loaded)return;
- try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,fame,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent}))}catch(e){}
+ try{localStorage.setItem(SAVE_KEY,JSON.stringify({balance,debt,deposit,adminUsed,adminGuaranteed,spinCount,jackpotActive,jackpotChain,jackpotGain,pending,nickname,stress,gameMin,beds,shares,stockPrice,stockHist,stockClock,stockCount,dpot,dstreak,pets,best:bestEver,last:$('lastresult').textContent,medal:MG.dump()}))}catch(e){}
 }
 function load(){
  let d=null;try{d=JSON.parse(localStorage.getItem(SAVE_KEY))}catch(e){}
@@ -282,7 +304,7 @@ function load(){
   dpot=Math.floor(num(d.dpot,0));dstreak=Math.floor(num(d.dstreak,0));
   if(d.last){$('lastresult').textContent=d.last;$('lastresult').hidden=false}
  }
- loadLife(d);
+ loadLife(d);MG.load(d&&d.medal);
  loaded=true;showMode();
  // 回転中に閉じた場合は、決まっていた結果を精算する
  const p=d&&d.pending;
@@ -291,36 +313,29 @@ function load(){
  }
  $('rankin').value=nickname;show();showCount();showDbl();if(dpot)dblMessage('前回の続きです。続けるか受け取るか選ぼう');
 }
-function resetAll(){
- lifeReset();petReset();dpot=0;dstreak=0;dchoosing=false;showDbl();dblMessage('賭け金を決めて、左か右を選ぼう');cancelAnimationFrame(reelFrame);clearEffects();pending=null;stopped=[true,true,true];$('spin').disabled=false;
- document.querySelectorAll('[data-stop]').forEach(x=>x.disabled=true);['7️⃣','💎','⭐'].forEach((x,i)=>$('r'+i).textContent=x);
- balance=1000;debt=0;deposit=0;spinCount=0;adminUsed=false;adminGuaranteed=false;jackpotActive=false;jackpotChain=0;jackpotGain=0;
- $('lastresult').textContent='';$('lastresult').hidden=true;$('slotfx').textContent='🎰 READY';slotMessage('SPINして、狙った位置でSTOP！');
- showMode();showCount();show();bankMessage('最初の状態に戻しました');
-}
 $('wipe').onclick=()=>{
  const b=$('wipe');
  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='もう一度押すと全部消えます';setTimeout(()=>{b.dataset.sure='';b.textContent='最初からやり直す'},4000);return}
- b.dataset.sure='';b.textContent='最初からやり直す';resetAll();
+ lifeReset();petReset();MG.reset();dpot=0;dstreak=0;dchoosing=false;showDbl();dblMessage('賭け金を決めて、左か右を選ぼう');clearInterval(timer);clearEffects();pending=null;stopped=[true,true,true];$('spin').disabled=false;
+ document.querySelectorAll('[data-stop]').forEach(x=>x.disabled=true);document.querySelectorAll('.reel').forEach(x=>x.classList.remove('spinning'));
+ balance=1000;debt=0;deposit=0;spinCount=0;adminUsed=false;adminGuaranteed=false;jackpotActive=false;jackpotChain=0;jackpotGain=0;
+ $('lastresult').textContent='';$('lastresult').hidden=true;$('slotfx').textContent='🎰 READY';slotMessage('SPINして、狙った位置でSTOP！');
+ b.dataset.sure='';b.textContent='最初からやり直す';showMode();showCount();show();bankMessage('最初の状態に戻しました');
 };
-let erasing=false,noticeT=null;
-function notice(t){const n=$('notice');n.textContent=t;n.hidden=false;clearTimeout(noticeT);noticeT=setTimeout(()=>n.hidden=true,5000)}
-function eraseByDebt(){erasing=false;if(debt<=DEBT_MAX)return;resetAll();$('eraseoverlay').hidden=false}
-$('eraseclose').onclick=()=>$('eraseoverlay').hidden=true;
 // ---- オンラインランキング ----
 let db=null,myId=null,joined=false,syncTimer=null,writing=Promise.resolve(),lastSent='';
 function rankMessage(t){$('rankmsg').textContent=t}
 function queue(job){writing=writing.then(job).catch(()=>{lastSent='';rankMessage('ランキングに書き込めませんでした。閲覧のみの共有設定か、通信エラーの可能性があります')});return writing}
 function syncScore(){
  if(!db||!joined||adminUsed)return;
- if(syncTimer)return;syncTimer=setTimeout(()=>{syncTimer=null;queue(async()=>{
+ clearTimeout(syncTimer);syncTimer=setTimeout(()=>queue(async()=>{
   if(adminUsed||!joined)return;
   const bp=bestPet(),key=nickname+'|'+net()+'|'+debt+'|'+(bp?bp.type+bp.kg:'');if(key===lastSent)return;
   const rd={name:nickname,score:net(),debt};if(bp){rd.pet=bp.kg;rd.petType=bp.type}await db.doc('rankings/'+myId).set(rd);lastSent=key;rankMessage('登録中：スコアは自動で更新されます');
- })},1500);
+ }),1500);
 }
 function removeScore(){
- if(!db)return;clearTimeout(syncTimer);syncTimer=null;const was=joined;joined=false;lastSent='';
+ if(!db)return;clearTimeout(syncTimer);const was=joined;joined=false;lastSent='';
  if(was)queue(async()=>{await db.doc('rankings/'+myId).delete();rankMessage('管理者モードを使ったため、ランキングから外しました')});
 }
 function renderRank(snap){
@@ -356,7 +371,7 @@ const firebaseDb={
 $('fbsave').onclick=()=>{
  const url=$('fburl').value.trim().replace(/\/+$/,''),key=$('fbkey').value.trim();
  if(!URL_RE.test(url))return rankMessage('URLが違います。https:// で始まり firebaseio.com か firebasedatabase.app で終わるURLを貼ってください');
- if(!KEY_RE.test(key))return rankMessage('秘密のコードは半角の英数字（-と_も可）で12文字以上にしてください');
+ if(!KEY_RE.test(key))return rankMessage('合言葉は半角の英数字（-と_も可）で12文字以上にしてください');
  try{localStorage.setItem(NET_KEY,JSON.stringify({url,key,id:myId||'u'+Date.now().toString(36)+Math.random().toString(36).slice(2,10)}))}catch(e){return rankMessage('このブラウザでは保存できません。プライベートモードを解除してください')}
  save();location.reload();
 };
@@ -378,23 +393,9 @@ $('fbshare').onclick=async()=>{
  box.value=link;box.hidden=false;
  try{await navigator.clipboard.writeText(link);rankMessage('コピーしました。ひよりさんだけに送ってください')}catch(e){box.select();rankMessage('下のリンクを長押ししてコピーしてください')}
 };
-const DB_URL='https://kazuno-f8085-default-rtdb.firebaseio.com';
-$('fburl').value=DB_URL;
-$('codeskip').onclick=()=>$('codeoverlay').hidden=true;
-$('codego').onclick=async()=>{
- const key=$('codein').value.trim(),msg=t=>$('codemsg').textContent=t,btn=$('codego');
- if(!KEY_RE.test(key))return msg('半角の英数字（-と_も可）で12文字以上にしてください');
- btn.disabled=true;msg('接続を確認中…');
- try{
-  const r=await fetch(`${DB_URL}/rooms/${key}/box.json`,{cache:'no-store'});
-  if(!r.ok){msg('つながりません。Firebaseのルールを「公開」したか確認してください');return}
-  localStorage.setItem(NET_KEY,JSON.stringify({url:DB_URL,key,id:'u'+Date.now().toString(36)+Math.random().toString(36).slice(2,10)}));
-  save();location.reload();
- }catch(e){msg('接続できませんでした。通信とブラウザの設定を確認してください')}finally{btn.disabled=false}
-};
 function startRanking(){
  readLink();let c=null;try{c=JSON.parse(localStorage.getItem(NET_KEY))}catch(e){}
- if(!c||!URL_RE.test(c.url)||!KEY_RE.test(c.key)||!/^u[a-z0-9]+$/.test(c.id)){$('codeoverlay').hidden=false;return}
+ if(!c||!URL_RE.test(c.url)||!KEY_RE.test(c.key)||!/^u[a-z0-9]+$/.test(c.id)){$('netbox').open=true;return}
  netUrl=c.url;netKey=c.key;myId=c.id;db=firebaseDb;$('fburl').value=netUrl;$('fbkey').value=netKey;$('fbshare').hidden=false;$('rankform').hidden=false;
  rankMessage('ランキングに接続中…');
  db.collection('rankings').orderBy('score').onSnapshot(renderRank,()=>rankMessage('接続できません。URL・合言葉・ルール設定・通信を確認してください'));
@@ -404,7 +405,7 @@ function startRanking(){
 // ---- ペットショップ ----
 let pets=[],bestEver=null,hatching=false,hatchT=null;
 const MAXSLOT=5,SPN={cat:'ノルウェージャン',dog:'トイプードル',red:'赤いドラゴン',black:'黒いドラゴン'};
-const EGGS=[{price:1e6,lab:'100万',types:['cat','dog'],min:10,max:100,a:1.4,txt:'🐱ノルウェージャンフォレストキャット／🐩トイプードル'},{price:1e8,lab:'1億',types:['red','black'],min:50,max:9999,a:1.7,txt:'🐉赤いドラゴン／🐉黒いドラゴン'}];
+const EGGS=[{price:1e8,lab:'1億',types:['cat','dog'],min:10,max:100,a:1.4,txt:'🐱ノルウェージャンフォレストキャット／🐩トイプードル'},{price:1e12,lab:'1兆',types:['red','black'],min:50,max:9999,a:1.7,txt:'🐉赤いドラゴン／🐉黒いドラゴン'}];
 EGGS.forEach(e=>{const n=e.max-e.min+1;e.cum=new Float64Array(n);let s=0;for(let i=0;i<n;i++){s+=Math.pow(i+1,-e.a);e.cum[i]=s}e.total=s});
 const eggOf=t=>EGGS.find(e=>e.types.includes(t));
 const drawKg=e=>{const r=Math.random()*e.total;let lo=0,hi=e.cum.length-1;while(lo<hi){const m=(lo+hi)>>1;if(e.cum[m]>r)hi=m;else lo=m+1}return e.min+lo};
@@ -603,7 +604,7 @@ const START_PRICE=1000,BANKRUPT=10,STOCK_SEC=120,BANKRUPT_DEBT=1e6,MAX_DRAIN=1e5
 let shares=0,stockPrice=START_PRICE,stockHist=[],stockClock=0,stockCount=0,drainClock=0;
 function weighted(min,max){const c=[];let t=0;for(let i=0;i<=max-min;i++){t+=Math.pow(i+1,-1.4);c.push(t)}const r=Math.random()*t;return min+c.findIndex(v=>v>r)}
 function stockStep(){
- const d=++stockCount,up=adminGuaranteed||Math.random()<.5,amt=weighted(200,2000);
+ const d=++stockCount,up=adminGuaranteed||Math.random()<.4,amt=up?weighted(10,1000):weighted(20,1200);
  stockPrice=Math.min(1e6,stockPrice+(up?amt:-amt));
  let text=(up?'+':'−')+amt.toLocaleString(),note='';
  if(stockPrice<=BANKRUPT){
@@ -626,14 +627,6 @@ function trade(buy,all){
  show();showStock();$('stmsg').textContent=`${n.toLocaleString()}株を${total.toLocaleString()}チップで${buy?'買いました':'売りました'}`;
 }
 $('stbuy').onclick=()=>trade(true);$('stsell').onclick=()=>trade(false);$('stbuyall').onclick=()=>trade(true,true);$('stsellall').onclick=()=>trade(false,true);
-// ---- 知名度 ----
-const FAME_PRICE=1e5,FAME_INCOME=100,FAME_MAX=1e9;let fame=0,fameClock=0;
-function showFame(){$('famecnt').textContent=fame.toLocaleString()+'人';$('fameinc').textContent='+'+(fame*FAME_INCOME).toLocaleString()}
-document.querySelectorAll('[data-fame]').forEach(b=>b.onclick=()=>{
- const max=Math.min(Math.floor(balance/FAME_PRICE),FAME_MAX-fame),n=b.dataset.fame==='max'?max:Number(b.dataset.fame);
- if(n<1||n>max){$('famemsg').textContent='チップが足りません（1人10万）';return}
- balance-=n*FAME_PRICE;fame+=n;show();showFame();$('famemsg').textContent=`知名度を${n.toLocaleString()}人買いました`;
-});
 // ---- 時間を進める（画面を開いている間だけ） ----
 function advance(sec){
  const before=day();gameMin+=sec;
@@ -647,8 +640,6 @@ function advance(sec){
    if(a+b>0){balance-=a;deposit-=b;changed=true}
   }
  }else drainClock=0;
- // 知名度の利益（1秒ごと）
- fameClock+=sec;while(fameClock>=1){fameClock-=1;if(fame){balance+=fame*FAME_INCOME;changed=true}}
  stockClock+=sec;
  while(stockClock>=STOCK_SEC){stockClock-=STOCK_SEC;stockStep();changed=true}
  if(changed){show();showStock()}
@@ -666,52 +657,633 @@ function loadLife(d){
   const num=(v,def,max)=>Number.isFinite(v)&&v>=0&&v<=max?v:def;
   stress=num(d.stress,0,100);gameMin=num(d.gameMin,420,1e12);shares=Math.floor(num(d.shares,0,1e15));
   stockPrice=Math.floor(num(d.stockPrice,START_PRICE,1e6))||START_PRICE;
-  fame=Math.floor(num(d.fame,0,FAME_MAX));
   stockClock=num(d.stockClock,0,STOCK_SEC);stockCount=Math.floor(num(d.stockCount,0,1e12));
   if(Array.isArray(d.beds))beds=[0,...d.beds.filter(i=>i>0&&BEDS[i])];
   if(Array.isArray(d.stockHist)&&'stockCount' in d)stockHist=d.stockHist.filter(h=>h&&Number.isFinite(h.price)).slice(0,7).map(h=>({d:Number(h.d)||0,up:!!h.up,text:String(h.text).slice(0,30),price:h.price}));
  }
- showBed();renderShop();showStock();showFame();
+ showBed();renderShop();showStock();
 }
-function lifeReset(){stress=0;gameMin=420;beds=[0];sleeping=false;shares=0;stockPrice=START_PRICE;stockHist=[];stockClock=0;stockCount=0;drainClock=0;fame=0;fameClock=0;showFame();$('famemsg').textContent='知名度を上げると利益が増えます';showBed();renderShop();showStock();showLife();$('shopmsg').textContent='買ったベッドは家に自動で反映されます';$('stmsg').textContent='安いときに買って、高いときに売ろう'}
-// ---- 桃鉄ワールド風メダルプッシャー（100チップ=1メダル） ----
-const PW=320,PH=380,PR=11,CITY=['東京','北京','バンコク','ドバイ','カイロ','ロンドン','パリ','ローマ','ニューヨーク','メキシコ','リオ','ケープタウン','モスクワ','ソウル','シドニー','ホノルル'];
-const pctx=$('pcv').getContext('2d'),pKind=i=>i===0?'start':i%5===4?'bomb':i%3===0?'gold':'blue',pRx=()=>PR+Math.random()*(PW-2*PR);
-let pI=[],pT=0,pLast=0,pWon=0,pPos=0,pDest=5,pTrips=0,pVis=[0],pShown=-1;
-try{const w=JSON.parse(localStorage.getItem('vc_world')||'null'),ok=n=>Number.isInteger(n)&&n>=0&&n<16;if(w&&ok(w.pos)&&ok(w.dest)){pPos=w.pos;pDest=w.dest;pTrips=Math.floor(Number(w.trips))||0;if(Array.isArray(w.vis))pVis=w.vis.filter(ok)}}catch(e){}
-function pSave(){try{localStorage.setItem('vc_world',JSON.stringify({pos:pPos,dest:pDest,trips:pTrips,vis:pVis}))}catch(e){}}
-function pAdd(t,x,y){if(pI.length>=200){let k=0;pI.forEach((o,i)=>{if(o.y>pI[k].y)k=i});pFall(pI.splice(k,1)[0])}pI.push({t,x,y})}
-function pRain(n){for(let i=0;i<n;i++)setTimeout(()=>pAdd(0,pRx(),44),i*140)}
-function pMap(){const m=$('pmap');m.textContent='';CITY.forEach((n,i)=>{const k=pKind(i),t=el('div','worldtile'+(i===pPos?' current':'')+(i===pDest?' dest':'')+(pVis.includes(i)?' visited':''));t.append(el('b','',n),el('small','',i===pPos?'📍現在地':i===pDest?'🎯目的地':k==='bomb'?'💀':k==='gold'?'🟡':'🔵'));m.append(t)})}
-function pFall(o){
- if(o.t===0){if(o.x>40&&o.x<PW-40){balance+=100;pWon++;show();save()}else $('pmsg').textContent='🕳️ 左右の溝に落ちた…ハズレ';return}
- if(o.t===2){const p=[0,0,5,10,20,50][Math.floor(Math.random()*6)];balance+=p*100;$('pmsg').textContent=p?`💀 ボンビーゲーム成功！${p}メダル（${(p*100).toLocaleString()}チップ）獲得！`:'💀 ボンビーゲーム失敗…ボンビーにメダルを取られた！';show();save();return}
- const d=1+Math.floor(Math.random()*6);let t=`🎲 ${d}マス進んだ！`,arr=false;
- for(let k=0;k<d;k++){pPos=(pPos+1)%16;if(!pVis.includes(pPos))pVis.push(pPos);if(pPos===pDest){arr=true;break}}
- pTrips++;t+=`${CITY[pPos]}に到着（${pTrips}回目）`;
- if(arr){const n=10+Math.floor(Math.random()*11);pRain(n);t+=`\n🏆 目的地到着！飛行機から${n}メダルが降ってくる！`;do{pDest=Math.floor(Math.random()*16)}while(pDest===pPos)}
- else{const k=pKind(pPos);if(k==='bomb'){pAdd(2,pRx(),44);t+='\n💀 ボンビー駅！ボンビーボールが出現。落とせばボンビーゲーム！'}else if(k==='gold'){pRain(6);t+='\n🟡 黄マス！6メダルが降ってくる！'}else{pRain(2);t+='\n🔵 青マス！2メダルが降ってくる'}}
- $('pmsg').textContent=t;pMap();pSave();
+function lifeReset(){stress=0;gameMin=420;beds=[0];sleeping=false;shares=0;stockPrice=START_PRICE;stockHist=[];stockClock=0;stockCount=0;drainClock=0;showBed();renderShop();showStock();showLife();$('shopmsg').textContent='買ったベッドは家に自動で反映されます';$('stmsg').textContent='安いときに買って、高いときに売ろう'}
+// ===================== メダルゲーム =====================
+const MG=(()=>{
+// ---- ① ルール ----
+const RULE={chipsPerMedal:100,gaugeMedals:10,gaugeMax:10,propertyNeed:8,
+ startBalls:10,ballPrice:5, // 指示書に指定なし：最初のボール数と、メダルでの購入価格
+ dest:{size:6,duplicate:'never'}, // 'never'=同じ数字は出ない ／ 'fail'=同じ数字が出たら失敗
+ road:{turns:6,size:6,walls:4},
+ king:{turns:10,goal:170,enemyStart:140,playerDice:5,enemyDice:1,hotSum:22},
+ fish:{seconds:60,onScreen:5,reel:3},
+ pocon:{distance:30,stopMin:2,stopMax:5},
+ cards:{turns:10,pairs:10,memory:.45},
+ ikkaku:{seconds:60,boxes:9}};
+// ---- ② 確率（[結果, 重み%]）----
+const ODDS={
+ medal:[[10,40],[20,30],[30,20],[50,8],[100,2]],
+ saving:[[10,50],[20,30],[50,20]], // 指示書に確率の指定なし
+ card:[['m10',30],['m20',20],['m30',15],['m50',10],['ball',10],['real',10],['bombi',5]],
+ ball:[[1,70],[2,20],[3,10]],
+ slot:[[0,30],[10,25],[20,20],[50,15],[100,8],[300,2]],
+ momo:[['m10',30],['m20',25],['m30',20],['m50',10],['ball',10],['real',5]],
+ property:[['farm',25],['food',22],['factory',20],['tour',15],['shop',13],['special',5]], // 指定なし
+ real:[['medal',35],['ikkaku',10],['fuel',15],['sonic',15],['power',15],['bombi',5],['special',5]], // 指定なし
+ realMedal:[[50,50],[100,35],[200,15]], // 指定なし
+ special:[['m',50],['b',50]], // 指定なし
+ ikkaku:[[10,10],[50,20],[100,25],[200,20],[500,15],[1000,10]],
+ bag:[['m50',30],['m100',25],['m200',20],['m300',10],['ikkaku',5],['fuel',5],['special',5]],
+ double:[[true,50],[false,50]],
+ bombiType:[['road',30],['fish',25],['pocon',15],['king',10],['world',10],['scatter',10]], // 指定なし
+ roadPiece:[[1,40],[2,40],[3,20]],
+ fishKind:[[0,45],[1,30],[2,15],[3,8],[4,2]]};
+// ---- ③ 配当（単位：メダル枚）----
+const PAY={
+ property:{farm:20,food:30,factory:40,tour:50,shop:60,special:100},
+ multi:{1:4,2:4,3:4,4:3,5:3,6:4},
+ destClear:500,bombiDuplicate:50,
+ road:{clear:300},king:{base:1500,inTime:500},
+ fish:[10,20,50,100,200],
+ pocon:{base:750,exact:500},
+ world:[100,200,300,400,400,600],worldComplete:300,
+ scatterBase:100,special:100,specialBalls:2,fuel:10,powerDice:2,
+ // 物件の購入価格（メダル）。指示書に指定なし
+ price:{farm:10,food:15,factory:20,tour:25,shop:30,special:50},
+ // 指示書に枚数指定のない「ゲーム中の配当」
+ inGame:{roadCoin:10,kingHot:20,poconRoll:10,scatterPair:10}};
+// ---- ④ 演出・表示 ----
+const FX={
+ station:{medal:['🪙','メダル獲得駅'],saving:['🏦','大当たり貯金駅'],card:['🎴','カード獲得駅'],property:['🏠','物件獲得駅'],ball:['🎲','サイコロボール獲得駅'],bombi:['👿','ボンビーカード駅'],slot:['🎰','メダルスロット駅'],real:['💳','リアルカード駅']},
+ prop:{farm:'農業',food:'食品',factory:'工業',tour:'観光',shop:'商業',special:'特殊'},
+ bombi:{road:'通常ボンビー：道つなぎ',king:'キングボンビー：追いかけっこ',fish:'ミニボンビー：魚釣り',pocon:'ポコン：チキンレース',world:'世界旅行ボンビー：都市巡り',scatter:'ばらまきボンビー：カード合わせ'},
+ fish:[['🐟','小魚',70,26],['🐠','普通の魚',90,30],['🐡','大きな魚',115,40],['🐠','金色の魚',165,30],['🎁','宝箱',130,30]],
+ city:['東京','イースター島','パリ','カイロ','リオデジャネイロ','ニューヨーク'],cityNeed:[2,2,1,3,3,4],
+ dice:'⚀⚁⚂⚃⚄⚅',rollMs:1100,
+ shops:{farm:['麦畑ファーム','みかん果樹園','高原牧場'],food:['港の寿司店','手打ちうどん館','水の都ジェラート'],factory:['ガラス工房','造船ドック','機械工場'],tour:['ゴンドラ遊覧','温泉旅館','展望タワー'],shop:['中央百貨店','運河マーケット','駅前モール'],special:['黄金の劇場','宝石博物館','大鐘楼']},
+ cardInfo:{'メダル':'すぐにメダルが払い出されます','サイコロボール':'サイコロを振れる回数が増えます','ボンビーカード':'好きなときに使うとボンビーゲームが始まります','メダル配当カード':'メダルがすぐ払い出されます','一獲千金カード':'一獲千金ゲームに挑戦できます','給油カード':'次の移動距離が10マス増えます','音速カード':'次のサイコロの出目が2倍になります','サイコロ強化カード':'次のサイコロが2個増えます','リアルボンビーカード':'ボンビーゲームがすぐ始まります','特殊カード':'メダル100枚かサイコロボール2個がもらえます'}};
+const BOARD=['medal','card','property','ball','medal','saving','slot','property','real','medal','ball','card','property','saving','medal','bombi','property','ball','slot','card','property','medal','saving','ball','real','property','card','slot','ball','medal'];
+const NAMES=['水の都','橋のたもと','港町','鐘の塔','市場前','金庫通り','星見台','果樹園','仮面館','中央広場','運河口','占い横丁','工房町','宝石坂','灯台下','黒雲峠','漁師町','渡し場','遊技場','絵札小路','商人街','麦畑','両替所','船着場','秘宝庫','丘の上','図書館','劇場前','朝日浜','終着橋'];
+
+// ---- 抽選 ----
+const admin=()=>adminGuaranteed;
+function draw(table,best){
+ if(admin()&&best!==undefined)return best;
+ let r=Math.random()*table.reduce((a,x)=>a+x[1],0);
+ for(const [v,w] of table){if((r-=w)<0)return v}
+ return table[table.length-1][0];
 }
-$('pshot').onclick=()=>{if(balance<100){$('pmsg').textContent='チップ不足！1メダル（100チップ）必要だよ。';return}balance-=100;pAdd(Math.random()<.04?1:0,PW/2+(PW/2-24)*Math.sin(pT*.9),44);show();save()};
-function pDraw(pb){const c=pctx;c.clearRect(0,0,PW,PH);c.fillStyle='#0d1f17';c.fillRect(0,0,PW,PH);
- pI.forEach(o=>{c.beginPath();c.arc(o.x,o.y,PR,0,7);c.fillStyle=o.t===0?'#e5c65c':o.t===1?'#f5f0df':'#6a2a8a';c.fill();c.strokeStyle=o.t===0?'#8d6a12':'#222';c.lineWidth=2;c.stroke();if(o.t){c.font='16px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(o.t===1?'🎲':'💀',o.x,o.y+1)}});
- c.fillStyle='#7a2a2a';c.fillRect(0,PH-6,40,6);c.fillRect(PW-40,PH-6,40,6);c.fillStyle='#4a5a52';c.fillRect(0,0,PW,pb);c.fillStyle='#8b95a0';c.fillRect(0,pb-6,PW,6);
- const x=PW/2+(PW/2-24)*Math.sin(pT*.9);c.fillStyle='#ffe57b';c.beginPath();c.moveTo(x-8,2);c.lineTo(x+8,2);c.lineTo(x,14);c.fill();
- if(pShown!==balance){pShown=balance;$('pchips').textContent=balance.toLocaleString()}$('pwon').textContent=pWon+'枚'}
-function pLoop(ts){
- requestAnimationFrame(pLoop);
- if(document.hidden||!$('pusher').classList.contains('on')){pLast=0;return}
- const dt=pLast?Math.min(.05,(ts-pLast)/1000):.016;pLast=ts;pT+=dt;
- const pb=60+30*Math.sin(pT*2.2);
- for(let n=0;n<4;n++){
-  for(let i=0;i<pI.length;i++)for(let j=i+1;j<pI.length;j++){const a=pI[i],b=pI[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);if(d<2*PR&&d>.01){const o=(2*PR-d)/2/d;a.x-=dx*o;a.y-=dy*o;b.x+=dx*o;b.y+=dy*o}}
-  pI.forEach(o=>{o.x=Math.min(PW-PR,Math.max(PR,o.x));if(o.y<pb+PR)o.y=pb+PR});
+const rnd=n=>Math.floor(Math.random()*n),die=()=>1+rnd(6);
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+
+// ---- 状態（すべて保存できる形）----
+let S;
+function fresh(){
+ const s={medals:0,queue:0,balls:RULE.startBalls,saving:0,gauge:0,gaugeCount:0,pos:0,dest:12,props:[],bombiCard:false,bombiType:'road',
+  boost:{fuel:0,sonic:0,power:0},rolling:null,walk:null,events:[],game:null,log:[],coins:[],
+  stat:{start:0,inserted:0,spawned:0,fallen:0,awarded:0}};
+ s.coins=layout();
+ s.stat.start=s.coins.length;return s;
+}
+function say(t,big){S.log.unshift(t);S.log.length=Math.min(S.log.length,12);$('mdmsg').textContent=t;$('mdmsg').className='msg'+(big?' win':'');}
+// 配当はここだけを通る。所持メダルは増やさず、払い出し待ちに積む
+function award(n){if(n>0){S.queue+=n;S.stat.awarded+=n}}
+function takeSaving(){const v=S.saving;S.saving=0;return v}
+
+// ---- アイテム・カード ----
+function giveBalls(n){S.balls+=n}
+function giveBombiCard(){
+ if(S.bombiCard){award(PAY.bombiDuplicate);return `ボンビーカードは所持中のため、代わりにメダル${PAY.bombiDuplicate}枚`}
+ S.bombiCard=true;return `ボンビーカードを1枚獲得（${FX.bombi[S.bombiType]}）`;
+}
+function startBombi(){const t=S.bombiType;S.bombiType=draw(ODDS.bombiType);S.events.push({t})}
+function useBombiCard(){if(!S.bombiCard||busy())return;S.bombiCard=false;startBombi();say('ボンビーカードを使った！',true);flush()}
+function realCard(kind){
+ const k=kind||draw(ODDS.real,'ikkaku');
+ if(k==='medal'){const n=draw(ODDS.realMedal,200);award(n);return `メダル配当カード：${n}枚`}
+ if(k==='ikkaku'){S.events.push({t:'ikkaku'});return '一獲千金カード：一獲千金ゲーム開始'}
+ if(k==='fuel'){S.boost.fuel++;return `給油カード：次の移動が${PAY.fuel}マス増える`}
+ if(k==='sonic'){S.boost.sonic++;return '音速カード：次の出目が2倍'}
+ if(k==='power'){S.boost.power++;return `サイコロ強化カード：次はサイコロ+${PAY.powerDice}個`}
+ if(k==='bombi'){startBombi();return 'リアルボンビーカード：ボンビーゲーム開始'}
+ if(draw(ODDS.special,'m')==='m'){award(PAY.special);return `特殊カード：メダル${PAY.special}枚`}
+ giveBalls(PAY.specialBalls);return `特殊カード：サイコロボール${PAY.specialBalls}個`;
+}
+function prize(k){ // カードルーレット・桃ゲージ・福袋の共通処理
+ if(k[0]==='m'){const n=+k.slice(1);award(n);return `メダル${n}枚`}
+ if(k==='ball'){giveBalls(1);return 'サイコロボール1個'}
+ if(k==='real')return `リアルカード → ${realCard()}`;
+ if(k==='bombi')return giveBombiCard();
+ return realCard(k);
+}
+function addProperty(k){
+ S.props.push(k||draw(ODDS.property,'special'));
+ if(S.props.length>=RULE.propertyNeed)S.events.push({t:'settle',props:S.props.splice(0,RULE.propertyNeed)});
+}
+function showCard(title,text){ // 引いたカードの種類と効果を表示（ゲームを始めるカードはその後に開始）
+ const names=Object.keys(FX.cardInfo).sort((a,b)=>b.length-a.length),parts=text.split(' → '),lastPart=parts[parts.length-1];
+ const name=names.find(n=>lastPart.startsWith(n))||'カード';return{t:'card',head:title,name,text,info:FX.cardInfo[name]||''};
+}
+function stationEvent(type){
+ const name={medal:'お金マス',saving:'大当たり貯金マス',card:'カードマス',property:'物件マス',ball:'サイコロボールマス',bombi:'ボンビーカードマス',slot:'スロットマス',real:'リアルカードマス'}[type];let t='',big=false;
+ if(type==='medal'){const n=draw(ODDS.medal,100);award(n);moneyFx(n);t=`メダル${n}枚`;big=n>=50}
+ else if(type==='saving'){const n=draw(ODDS.saving,50);S.saving+=n;moneyFx(n);t=`大当たり貯金 +${n}枚（合計${S.saving}枚）`}
+ else if(type==='card'||type==='real'){const at=S.events.length;t=type==='card'?prize(draw(ODDS.card,'m50')):realCard();S.events.splice(at,0,showCard(name,t))}
+ else if(type==='property'){S.events.push({t:'buy',kind:draw(ODDS.property,'special')});t='物件が売りに出ています'}
+ else if(type==='ball'){const n=draw(ODDS.ball,3);giveBalls(n);t=`サイコロボール${n}個`}
+ else if(type==='bombi'){t=giveBombiCard()}
+ else if(type==='slot'){const n=draw(ODDS.slot,300);S.events.push({t:'reel',n});t='スロット回転！'}
+ say(`${FX.station[type][0]} ${name}：${t}`,big);if(big)snd('win');
+}
+// 桃ゲージ：落下口に10枚入るごとに1段階
+function onFall(){
+ S.medals++;S.stat.fallen++;
+ if(++S.gaugeCount>=RULE.gaugeMedals){S.gaugeCount=0;
+  if(++S.gauge>=RULE.gaugeMax){S.gauge=0;say(`🍑 桃ゲージ満タン！ → ${prize(draw(ODDS.momo,'m50'))}`,true);snd('jp');flush()}}
+}
+
+// ---- すごろく ----
+const busy=()=>!!(S.game||S.rolling||S.walk||S.events.length);
+const stepTime=w=>Math.max(.09,Math.min(.28,2.4/w.total));
+function throwBall(){
+ if(busy())return;if(S.balls<1)return say('サイコロボールがありません。メダルで購入できます');
+ S.balls--;const n=1+S.boost.power*PAY.powerDice,dice=Array.from({length:n},()=>admin()?6:die());
+ let total=dice.reduce((a,b)=>a+b,0);if(S.boost.sonic)total*=2**S.boost.sonic;total+=S.boost.fuel*PAY.fuel;
+ S.boost={fuel:0,sonic:0,power:0};S.rolling={dice,total,t:0};snd('bet');say('サイコロを振った！');flush(true);
+}
+// 1マス進む。目的地に着いたら（通過でも）そこで停止
+function stepWalk(){
+ const L=BOARD.length,w=S.walk;if(!w)return;S.pos=(S.pos+1)%L;w.left--;
+ if(S.pos===S.dest){S.walk=null;S.dest=(S.pos+12+rnd(L-17))%L;S.events.push({t:'dest'});say(`🚩 ${NAMES[S.pos]}に目的地到着！`,true);snd('jp')}
+ else if(w.left<=0){S.walk=null;stationEvent(BOARD[S.pos])}
+}
+function move(total){S.walk={left:total,total,t:0};while(S.walk)stepWalk()}
+function buyBall(){if(S.medals<RULE.ballPrice)return say(`メダルが${RULE.ballPrice}枚必要です`);S.medals-=RULE.ballPrice;S.balls++;say('サイコロボールを1個買いました');flush();show()}
+function exchange(toMedal,n){
+ n=Math.floor(Number(n));if(!Number.isSafeInteger(n)||n<1||n>1e10)return say('1枚以上を入力してください');
+ const chips=n*RULE.chipsPerMedal;
+ if(toMedal){if(balance<chips)return say(`チップが足りません（${chips.toLocaleString()}チップ必要）`);balance-=chips;S.medals+=n}
+ else{if(S.medals<n)return say('メダルが足りません');S.medals-=n;balance+=chips}
+ say(toMedal?`${chips.toLocaleString()}チップ → メダル${n}枚`:`メダル${n}枚 → ${chips.toLocaleString()}チップ`);flush();show();
+}
+
+// ---- 物理演算（上段・押し板の上・下段の3面。各面で円盤の衝突と重なりを計算）----
+const W=300,R=10,D=R*2,TOP=2;
+const YU=150,FRONT=390;          // 上段の手前の端 ／ 下段の手前の端（払い出し口）
+const ZU=70,ZP=32,CT=5;          // 上段の高さ ／ 下段押し板の高さ ／ メダルの厚み
+const CAP=[150,90,340];          // 面ごとの払い出し上限 [上段, 押し板の上, 下段]
+const UP={min:24,max:76,period:3.0},LOW={min:YU+10,max:YU+72,period:3.8};
+const wave=(p,t,ph)=>p.min+(p.max-p.min)*(1-Math.cos(t*Math.PI*2/p.period+ph))/2;
+let pt=0,pu=UP.min,pl=LOW.min,hopper=0,falling=[],aim=W/2,spout=0;
+const mk=(x,y,d,z)=>({x,y,d,z:z||0,h:0,vx:0,vy:0,vh:0,spin:0});
+function layout(){ // 重ならない初期配置（開いた直後に勝手に落ちないように）
+ const a=[],rows=(d,y0,n,z)=>{for(let i=0;i<n;i++)a.push(mk(11+(z?10:0)+(i%(z?13:14))*21.3,y0+(i/(z?13:14)|0)*21,d,z))};
+ rows(2,LOW.max+R+2,112,0);rows(0,UP.max+R+2,42,0);rows(2,LOW.max+R+14,39,1);return a;
+}
+const count=d=>{let n=0;for(const c of S.coins)if(c.d===d)n++;return n};
+// 発射台からメダルを1枚打ち出す
+function insert(x){
+ if(S.medals<1)return say('メダルがありません。メニューでチップから交換してください');
+ if(count(0)>=CAP[0]+40)return say('上段がいっぱいです。少し待ってください');
+ S.medals--;S.stat.inserted++;
+ const c=mk(Math.max(R,Math.min(W-R,x===undefined?aim:x))+(Math.random()-.5)*3,pu+R+6+Math.random()*14,0);
+ c.h=55;c.vy=45+Math.random()*30;c.spin=1.1;S.coins.push(c);snd('tick');
+}
+// 払い出し：左右の専用バー（シューター）から上段か下段へ
+function dispense(){
+ const side=spout++%2,upper=count(0)<CAP[0]&&(Math.random()<.35||count(2)>=CAP[2]);
+ if(!upper&&count(2)>=CAP[2])return false;
+ const y=upper?pu+R+4+Math.random()*28:pl+R+4+Math.random()*44;
+ const c=mk(side?W-R-2-Math.random()*20:R+2+Math.random()*20,y,upper?0:2);
+ c.h=upper?40:75;c.vx=(side?-1:1)*(30+Math.random()*150);c.vy=Math.random()*20;c.spin=.8;S.coins.push(c);return true;
+}
+// 面の端から次の面へ落ちる
+function drop(c,d,dz){c.d=d;c.z=0;c.h=Math.max(c.h,0)+dz;c.vh=0;c.vy=Math.max(c.vy,34);c.spin=.7}
+function step(dt){
+ pt+=dt;const pu0=pu,pl0=pl;pu=wave(UP,pt,0);pl=wave(LOW,pt,1.6);const du=pu-pu0,dl=pl-pl0;
+ if(S.queue>0){
+  hopper+=dt*Math.min(30,8+S.queue/50);
+  while(hopper>=1&&S.queue>0){if(!dispense())break;hopper-=1;S.queue--;S.stat.spawned++}
+  hopper=Math.min(hopper,2);
+ }else hopper=0;
+ const cs=S.coins,f=Math.pow(.04,dt);
+ for(const c of cs){
+  if(c.h>0){c.vh+=520*dt;c.h-=c.vh*dt;if(c.h<=0){c.h=0;c.vh=0;c.land=true}}
+  c.x+=c.vx*dt;c.y+=c.vy*dt;if(c.h<=0){c.vx*=f;c.vy*=f}if(c.spin>0)c.spin=Math.max(0,c.spin-dt);
+  // 下段押し板の上のメダルは板と一緒に動き、引き込むときは上段の壁にせき止められる
+  if(c.d===1&&c.h<=0){c.y+=dl;if(c.y<YU+R)c.y=YU+R}
+  // 押し板が押し出す：板が前進するとメダルを前へ運び、戻るときは奥側へ滑らせる
+  if(c.d!==1&&c.h<=0){
+   const face=c.d?pl:pu,mv=c.d?dl:du;
+   if(c.y<face+R){
+    if(c.z<TOP){c.y=face+R;c.vy=Math.max(c.vy,Math.max(0,mv)/dt*.5)}
+    else if(mv>0)c.y+=mv;
+    else if(mv<0){c.y=Math.max(face+R,c.y+mv*.22);c.vy=Math.min(c.vy,mv*.35)}
+   }
+  }
  }
- for(let i=pI.length-1;i>=0;i--)if(pI[i].y>PH+PR)pFall(pI.splice(i,1)[0]);
- pDraw(pb);
+ const grid=new Map(),key=(d,x,y)=>d*100000+(x/D|0)+(y/D|0)*100;
+ const add=c=>{const k=key(c.d,c.x,c.y);let a=grid.get(k);if(!a)grid.set(k,a=[]);a.push(c)};
+ const near=(c,fn)=>{const k=key(c.d,c.x,c.y);for(let j=-100;j<=100;j+=100)for(let i=-1;i<=1;i++){const a=grid.get(k+i+j);if(a)for(const o of a)if(o!==c)fn(o)}};
+ for(const c of cs)if(c.h<=0)add(c);
+ // 着地と支え：下の段に支えがなければ落ち、真上に着地したら重なる
+ for(const c of cs){
+  if(c.h>0)continue;
+  if(c.land){c.land=false;let z=0;near(c,o=>{if(Math.hypot(o.x-c.x,o.y-c.y)<D*.45)z=Math.max(z,o.z+1)});c.z=Math.min(TOP,z)}
+  else if(c.z>0){let held=false;near(c,o=>{if(o.z===c.z-1&&(o.x-c.x)**2+(o.y-c.y)**2<(D*.8)**2)held=true});if(!held)c.z--}
+ }
+ // 重なりの解消：奥のメダルから順に手前側を押し出す（押し板の力が列の先まで伝わる）
+ for(let it=0;it<3;it++){
+  grid.clear();const order=cs.filter(c=>c.h<=0);
+  for(const c of order){c.x=Math.max(R,Math.min(W-R,c.x));const min=c.d===0?(c.z<TOP?pu+R:R):c.d===1?YU+R:(c.z<TOP?pl+R:YU+R);if(c.y<min)c.y=min;add(c)}
+  order.sort((a,b)=>a.y-b.y);
+  for(const c of order)near(c,o=>{
+   if(o.z!==c.z||o.y<c.y||(o.y===c.y&&o.x<=c.x))return;
+   const dx=o.x-c.x,dy=o.y-c.y;if(dx*dx+dy*dy>=D*D*.97)return;
+   o.y+=(c.y+Math.sqrt(D*D*.97-dx*dx)-o.y)*.8;
+   o.x=Math.max(R,Math.min(W-R,o.x+(Math.sign(dx)||Math.random()-.5)*(D-Math.abs(dx))*.04));
+  });
+ }
+ // 上段 → 押し板の上か下段 → 手前の払い出し口。獲得になるのは下段の手前だけ
+ for(let i=cs.length-1;i>=0;i--){const c=cs[i];if(c.h>0)continue;
+  if(c.d===0&&c.y>YU){const onTop=c.y+R*.6<pl;drop(c,onTop?1:2,onTop?ZU-ZP:ZU);if(!onTop)c.y=Math.max(c.y,pl+R);else c.y=Math.max(c.y,YU+R)}
+  else if(c.d===1&&c.y>pl+R*.4){drop(c,2,ZP);c.y=Math.max(c.y,pl+R)}
+  else if(c.d===2&&c.y>FRONT){cs.splice(i,1);falling.push({x:c.x,t:0});onFall()}
+ }
+ for(let i=falling.length-1;i>=0;i--){falling[i].t+=dt;if(falling[i].t>.6)falling.splice(i,1)}
 }
-for(let i=0;i<60;i++)pAdd(0,pRx(),110+Math.random()*(PH-150));
-pMap();requestAnimationFrame(pLoop);
+
+// ---- ミニゲーム（状態は S.game に保存。配当は finish で1回だけ）----
+const box=()=>$('mdgame');
+const btn=(label,fn,cls)=>{const b=el('button',cls||'',label);b.onclick=fn;return b};
+const row=(...a)=>{const r=el('div','betrow');r.append(...a);return r};
+const note=t=>el('div','mdnote',t);
+// total枚をまとめて払い出し予定にする
+function finish(total,lines,win){
+ const g=S.game;if(!g||g.done)return;g.done=true;award(total);
+ g.result={win,lines:[...lines,`合計払い出し：${total.toLocaleString()}枚`]};snd(win?'jp':'lose');say(`${g.title}：${total.toLocaleString()}枚を払い出し`,win);flush(true);
+}
+// ボンビー共通：成功時のみ ボーナス＋大当たり貯金 を加える
+function finishBombi(success,bonus,lines){
+ const g=S.game;if(g.done)return;const save_=success?takeSaving():0;
+ const total=g.inGame+(success?bonus+save_:0);
+ finish(total,[success?'成功！':'失敗…',...(success?lines:[]),`ゲーム中の配当：${g.inGame}枚`,...(success?[`大当たり貯金：${save_}枚`]:[])],success);
+}
+const GAMES={
+ // ---- 物件マス：価格と収益を見て購入 ----
+ buy:{title:'🏠 物件マス',
+  init(e){const list=FX.shops[e.kind];return{kind:e.kind,shop:list[rnd(list.length)]}},
+  buy(withChips){const g=S.game;if(g.done)return;const price=PAY.price[g.kind],chips=price*RULE.chipsPerMedal;
+   if(withChips?balance<chips:S.medals<price)return say('支払いに必要な分が足りません');
+   if(withChips)balance-=chips;else S.medals-=price;
+   g.done=true;addProperty(g.kind);const full=S.events.some(e=>e.t==='settle');
+   g.result={win:true,lines:[`${g.shop}を購入しました！`,full?`物件が${RULE.propertyNeed}個そろった！決算へ`:`所有物件 ${S.props.length}/${RULE.propertyNeed}`]};say(`🏠 ${g.shop}を購入`,true);snd('win');flush(true);show()},
+  skip(){const g=S.game;if(g.done)return;g.done=true;g.result={win:false,lines:['購入を見送りました']};flush(true)},
+  view(g,b){const price=PAY.price[g.kind],inc=PAY.property[g.kind],c=el('div','propcard k_'+g.kind);
+   c.append(el('div','pname',g.shop),el('div','pkind',FX.prop[g.kind]+'物件'));
+   for(const [k,v] of [['価格',`${price}枚（${(price*RULE.chipsPerMedal).toLocaleString()}チップ）`],['収益（決算配当）',`${inc}枚`],['倍率に当選すると',`${inc}枚 × 3〜4`]]){const r=el('div','prow2');r.append(el('span','',k),el('b','',v));c.append(r)}
+   b.append(c,note(`所持 ${S.medals.toLocaleString()}枚｜物件 ${S.props.length+(g.done?0:0)}/${RULE.propertyNeed}`));
+   if(!g.done){const m=btn('メダルで購入',()=>this.buy(false),'main'),k=btn('チップで購入',()=>this.buy(true),'main');m.disabled=S.medals<price;k.disabled=balance<price*RULE.chipsPerMedal;b.append(row(m,k,btn('見送る',()=>this.skip(),'main')))}}},
+ // ---- カードマス：引いたカードの種類と効果 ----
+ card:{title:'🎴 カード獲得',
+  init:e=>({head:e.head,name:e.name,text:e.text,info:e.info,done:false}),
+  ok(){const g=S.game;if(g.done)return;S.game=null;flush(true)},
+  view(g,b){const c=el('div','getcard');c.append(el('small','',g.head),el('div','cname',g.name),el('p','',g.text),el('p','cinfo',g.info));const o=btn('OK',()=>this.ok(),'spinbtn');o.id='mdok';b.append(c,o)}},
+ reel:{title:'🎰 メダルスロット',init:e=>({n:e.n,time:0}),
+  view(g,b){const r=el('div','mdreel',g.time>=1.5?`${g.n}枚`:'---');r.id='mdreelv';b.append(r)},
+  tick(g,dt){g.time+=dt;const r=$('mdreelv');if(g.time<1.5){if(r)r.textContent=ODDS.slot[rnd(ODDS.slot.length)][0]+'枚'}
+   else{if(r)r.textContent=g.n+'枚';finish(g.n,[g.n?`${g.n}枚が当選！`:'0枚…はずれ'],g.n>0)}}},
+ // ---- 目的地ボーナス ----
+ dest:{title:'🚩 目的地ボーナス',
+  init:()=>({panels:shuffle(Array.from({length:36},(_,i)=>i%6+1)),open:[],got:[],phase:'pick'}),
+  open(i){const g=S.game;if(g.done||g.phase!=='pick'||g.open.includes(i))return;
+   if(RULE.dest.duplicate==='never'&&g.got.includes(g.panels[i])){ // 未獲得の数字を持つ伏せパネルと中身を入れ替える
+    const c=g.panels.map((v,j)=>j).filter(j=>!g.open.includes(j)&&!g.got.includes(g.panels[j]));const j=c[rnd(c.length)];[g.panels[i],g.panels[j]]=[g.panels[j],g.panels[i]]}
+   const v=g.panels[i];g.open.push(i);snd('card');
+   if(g.got.includes(v))return finish(0,[`${v}が重複…目的地ボーナス失敗`],false);
+   g.got.push(v);if(g.got.length===4){g.phase='goddess';g.rest=[1,2,3,4,5,6].filter(n=>!g.got.includes(n));snd('jp')}flush(true)},
+  merge(){const g=S.game;if(g.done||g.phase!=='goddess')return;
+   g.last=g.rest[rnd(2)];g.got.push(g.last);const s=takeSaving(),lines=[`女神の合体から最後の数字「${g.last}」を獲得！クリア！`,`クリア配当：${PAY.destClear}枚`,`大当たり貯金：${s}枚`];
+   let extra=0;if(S.bombiCard){extra=PAY.bombiDuplicate;lines.push(`ボンビーカード所持中：代わりに${extra}枚`)}else{S.bombiCard=true;lines.push('ボンビーカードを1枚獲得')}
+   finish(PAY.destClear+s+extra,lines,true)},
+  view(g,b){
+   b.append(note('獲得した数字：'+[1,2,3,4,5,6].map(n=>g.got.includes(n)?`【${n}】`:g.last&&g.rest.includes(n)?'✨合体':'・').join(' ')));
+   if(g.phase==='goddess'){const s=el('div','goddess'+(g.done?' done':''));s.append(el('div','gd','👸✨'));
+    const o=el('div','orbs');if(g.done)o.append(el('span','orb final',g.last));else o.append(el('span','orb l',g.rest[0]),el('span','orb r',g.rest[1]));s.append(o);
+    if(!g.done)s.append(note(`女神が「${g.rest[0]}」と「${g.rest[1]}」を合体！ どちらが出てもクリア`),btn('女神の光を受け取る',()=>this.merge(),'spinbtn'));b.append(s)}
+   if(g.phase==='goddess')return; // 合体演出中はパネルを隠して女神を大きく見せる
+   const grid=el('div','dgrid');g.panels.forEach((v,i)=>{const o=g.open.includes(i),c=btn(o?String(v):'？',()=>this.open(i),o?'open':'');c.disabled=o||g.done||g.phase!=='pick';grid.append(c)});b.append(grid)}},
+ // ---- 決算 ----
+ settle:{title:'📊 決算ボーナス',
+  init(e){const kinds=[...new Set(e.props)],mult=PAY.multi[kinds.length]||PAY.multi[6];
+   let pick=kinds[rnd(kinds.length)];const sum=k=>e.props.filter(x=>x===k).length*PAY.property[k];if(admin())pick=kinds.reduce((a,k)=>sum(k)>sum(a)?k:a);
+   const base=e.props.reduce((a,k)=>a+PAY.property[k],0);return{props:e.props,kinds:kinds.length,mult,pick,base,total:base+sum(pick)*(mult-1),picked:sum(pick)}},
+  go(){const g=S.game;finish(g.total,[`${g.kinds}種類 → ${g.mult}倍`,`抽選：${FX.prop[g.pick]}物件（${g.picked}枚×${g.mult}）`,`8件の基本合計：${g.base}枚`],true)},
+  view(g,b){const l=el('div','mdchips');g.props.forEach(k=>l.append(el('span',g.done&&k===g.pick?'hit':'',`${FX.prop[k]} ${PAY.property[k]}`)));b.append(l,note(`合計${g.base}枚／${g.kinds}種類／倍率${g.mult}倍（抽選した1種類だけに適用）`));if(!g.done)b.append(btn('決算する（倍率の物件を抽選）',()=>this.go(),'spinbtn'))}},
+ // ---- 通常ボンビー：道つなぎ ----
+ road:{title:FX.bombi.road,
+  init(){const N=RULE.road.size,start=N*(N-1),goal=N-1;let walls,ok;
+   do{walls=shuffle([...Array(N*N).keys()].filter(i=>i!==start&&i!==goal)).slice(0,RULE.road.walls);
+    const dist={[start]:0},q=[start];while(q.length){const c=q.shift();for(const n of [c-N,c+N,c%N?c-1:-1,c%N<N-1?c+1:-1])if(n>=0&&n<N*N&&!walls.includes(n)&&!(n in dist)){dist[n]=dist[c]+1;q.push(n)}}ok=dist[goal]===2*(N-1)}while(!ok);
+   const coins=shuffle([...Array(N*N).keys()].filter(i=>i!==start&&i!==goal&&!walls.includes(i))).slice(0,8);
+   return{walls,coins,path:[start],at:start,turn:1,piece:draw(ODDS.roadPiece,3),inGame:0}},
+  moves(g){const N=RULE.road.size,out=[];for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){let x=g.at%N,y=g.at/N|0,way=[];for(let k=0;k<g.piece;k++){x+=dx;y+=dy;const i=y*N+x;if(x<0||y<0||x>=N||y>=N||g.walls.includes(i)||g.path.includes(i))break;way=[...way,i];out.push(way)}}return out},
+  go(way){const g=S.game;if(g.done)return;for(const i of way){g.path.push(i);const k=g.coins.indexOf(i);if(k>=0){g.coins.splice(k,1);g.inGame+=PAY.inGame.roadCoin}if(i===RULE.road.size-1){g.at=i;return finishBombi(true,PAY.road.clear,[`道つなぎ成功ボーナス：${PAY.road.clear}枚`])}}
+   if(way.length)g.at=way[way.length-1];snd('tick');
+   if(g.turn>=RULE.road.turns)return finishBombi(false);g.turn++;g.piece=draw(ODDS.roadPiece,3);flush(true)},
+  view(g,b){const N=RULE.road.size,m=g.done?[]:this.moves(g);b.append(note(`ターン ${g.turn}/${RULE.road.turns}｜道の長さ 最大${g.piece}マス｜ゲーム中の配当 ${g.inGame}枚`));
+   const grid=el('div','dgrid road');for(let i=0;i<N*N;i++){const way=m.find(w=>w[w.length-1]===i),c=btn(i===g.at?'🚃':i===N-1?'✈️':g.walls.includes(i)?'🪨':g.path.includes(i)?'🟨':g.coins.includes(i)?'🪙':'',()=>way&&this.go(way),way?'can':'');c.disabled=!way;grid.append(c)}b.append(grid);
+   if(!g.done){b.append(note('光っているマスをタップして道をつなぎ、右上の空港へ'));if(!m.length)b.append(btn('進めないのでターンを送る',()=>this.go([])))}}},
+ // ---- キングボンビー ----
+ king:{title:FX.bombi.king,
+  init:()=>({turn:0,me:0,foe:RULE.king.enemyStart,dice:[],fd:0,inGame:0}),
+  roll(){const g=S.game,K=RULE.king;if(g.done)return;g.turn++;g.dice=Array.from({length:K.playerDice},()=>admin()?6:die());const s=g.dice.reduce((a,b)=>a+b,0);g.me=Math.min(K.goal,g.me+s);if(s>=K.hotSum)g.inGame+=PAY.inGame.kingHot;snd('tick');
+   const ok=()=>finishBombi(true,PAY.king.base+(g.turn<=K.turns?PAY.king.inTime:0),[`基本ボーナス：${PAY.king.base}枚`,`${K.turns}ターン以内ゴール：${PAY.king.inTime}枚`]);
+   if(g.me>=K.goal)return ok();g.fd=admin()?1:die();g.foe=Math.min(K.goal,g.foe+g.fd);if(g.foe>=K.goal||g.turn>=K.turns)return finishBombi(false);flush(true)},
+  view(g,b){const K=RULE.king;b.append(note(`ターン ${g.turn}/${K.turns}｜合計${K.hotSum}以上で+${PAY.inGame.kingHot}枚｜ゲーム中の配当 ${g.inGame}枚`),track('🏃 あなた',g.me,K.goal,`残り${K.goal-g.me}`),track('👑 キングボンビー',g.foe,K.goal,`残り${K.goal-g.foe}`),note(g.dice.length?`あなた ${g.dice.map(v=>FX.dice[v-1]).join(' ')}　相手 ${g.fd&&g.me<K.goal?FX.dice[g.fd-1]:'—'}`:'キングボンビーより先にゴールしよう'));if(!g.done)b.append(btn('サイコロ5個を振る',()=>this.roll(),'spinbtn'))}},
+ // ---- ミニボンビー：魚釣り ----
+ fish:{title:FX.bombi.fish,
+  init(){return{left:RULE.fish.seconds,phase:'fish',inGame:0,fish:Array.from({length:RULE.fish.onScreen},()=>this.newFish()),wait:0,caught:0}},
+  newFish(){return{k:draw(ODDS.fishKind,4),x:Math.random()*85,y:5+Math.random()*75,d:Math.random()<.5?-1:1}},
+  catch(i){const g=S.game;if(g.done||g.phase!=='fish'||g.wait>0)return;const f=g.fish[i];g.inGame+=PAY.fish[f.k];g.caught++;g.wait=RULE.fish.reel;g.msg=`${FX.fish[f.k][1]} +${PAY.fish[f.k]}枚`;g.fish[i]=this.newFish();snd('win');flush(true)},
+  tick(g,dt){if(g.phase!=='fish')return;g.left-=dt;g.wait=Math.max(0,g.wait-dt);
+   for(const f of g.fish){f.x+=f.d*FX.fish[f.k][2]*dt/3;if(f.x>88){f.x=88;f.d=-1}if(f.x<0){f.x=0;f.d=1}}
+   if(g.left<=0){g.left=0;g.phase='double';return flush(true)}
+   const p=$('mdpond');if(p){[...p.children].forEach((c,i)=>{const f=g.fish[i];c.style.left=f.x+'%';c.style.top=f.y+'%'});$('mdfishinfo').textContent=this.info(g)}},
+  info:g=>`残り${Math.ceil(g.left)}秒｜ボーナス ${g.inGame}枚${g.wait>0?'｜巻き上げ中…':''}${g.msg?'｜'+g.msg:''}`,
+  double(){const g=S.game;if(g.done||g.phase!=='double')return;const ok=draw(ODDS.double,true),base=g.inGame,s=takeSaving();finish((ok?base*2:base)+s,[ok?'2倍成功！':'2倍失敗（前半分はそのまま獲得）',`釣りボーナス：${base}枚${ok?' ×2':''}`,`大当たり貯金：${s}枚`],true)},
+  view(g,b){if(g.phase==='fish'){const i=note(this.info(g));i.id='mdfishinfo';const p=el('div','pond');p.id='mdpond';g.fish.forEach((f,n)=>{const d=FX.fish[f.k],c=el('button',f.k===3?'gold':'',d[0]);c.onpointerdown=()=>this.catch(n);c.style.cssText=`left:${f.x}%;top:${f.y}%;font-size:${d[3]}px`;c.setAttribute('aria-label',d[1]);p.append(c)});b.append(i,p,note('魚をタップして釣ろう（金色に光る魚は100枚）'))}
+   else{b.append(note(`前半終了！ ボーナス ${g.inGame}枚`));if(!g.done)b.append(btn('後半：2倍抽選（成功50%）',()=>this.double(),'spinbtn'))}}},
+ // ---- ポコン：チキンレース ----
+ pocon:{title:FX.bombi.pocon,
+  init(){const P=RULE.pocon;return{me:P.distance,foe:P.distance,stopAt:P.stopMin+rnd(P.stopMax-P.stopMin+1),meStop:false,foeStop:false,bust:false,foeBust:false,inGame:0,msg:'サイコロを振るか、止まるかを選ぼう'}},
+  foeTurn(g){if(g.foeStop||g.foeBust)return;const v=admin()?1:die();if(v>g.foe){g.foeBust=true;g.foeMsg=`ポコン ${v}：行き過ぎ！`}else{g.foe-=v;g.foeMsg=`ポコン ${v}`;if(g.foe<=g.stopAt){g.foeStop=true;g.foeMsg+='（停止）'}}},
+  roll(){const g=S.game;if(g.done||g.meStop)return;const v=admin()?Math.min(6,Math.max(1,g.me)):die();snd('tick');
+   if(v>g.me){g.bust=true;return finishBombi(false)}g.me-=v;g.inGame+=PAY.inGame.poconRoll;g.msg=`あなた ${v}`;
+   if(g.me===0)return this.stop();this.foeTurn(g);flush(true)},
+  stop(){const g=S.game;if(g.done)return;g.meStop=true;while(!g.foeStop&&!g.foeBust)this.foeTurn(g);
+   const ok=g.foeBust||g.me<g.foe,exact=g.me===0;finishBombi(ok,PAY.pocon.base+(exact?PAY.pocon.exact:0),[`基本配当：${PAY.pocon.base}枚`,...(exact?[`ゴールぴったり：${PAY.pocon.exact}枚`]:[])])},
+  view(g,b){const L=RULE.pocon.distance;b.append(track('🏎️ あなた',L-g.me,L,g.bust?'行き過ぎ':`残り${g.me}m`),track('🦝 ポコン',L-g.foe,L,g.foeBust?'行き過ぎ':`残り${g.foe}m`),note(`${g.msg}　${g.foeMsg||''}｜ゲーム中の配当 ${g.inGame}枚`));
+   if(!g.done)b.append(row(btn('サイコロを振る',()=>this.roll(),'main'),btn('ここで止まる',()=>this.stop(),'main')),note('残りより大きい目が出ると負け。ポコンよりゴールに近く止まれば勝ち'))}},
+ // ---- 世界旅行ボンビー ----
+ world:{title:FX.bombi.world,
+  init:()=>({city:0,inGame:0,paris:false,msg:'東京から出発！'}),
+  roll(){const g=S.game;if(g.done)return;const i=g.city,need=FX.cityNeed[i],v=admin()?6:die(),ok=v>=need;snd('tick');
+   if(ok){g.inGame+=PAY.world[i];g.msg=`${FX.city[i]}：${v} 勝利！ +${PAY.world[i]}枚`;g.city++;
+    if(g.city===2){g.paris=true;g.msg+='　パリ到着！大当たり確定！';snd('jp')}
+    if(g.city===5){g.inGame+=PAY.worldComplete;g.msg+=`　ニューヨーク到着！コンプリートボーナス+${PAY.worldComplete}枚`}}
+   if(!ok||g.city>=6){const success=g.paris,s=success?takeSaving():0;return finish(g.inGame+s,[ok?'全都市制覇！':`${FX.city[i]}で敗退（${v}）`,`都市の配当：${g.inGame}枚`,...(success?[`大当たり貯金：${s}枚`]:[])],success)}flush(true)},
+  view(g,b){const l=el('div','mdchips');FX.city.forEach((c,i)=>l.append(el('span',i<g.city?'hit':i===g.city&&!g.done?'now':'',`${c} ${PAY.world[i]}`)));b.append(l,note(g.msg),note(`獲得中 ${g.inGame}枚`));if(!g.done)b.append(btn(g.city===2?'パリは勝利確定！サイコロを振る':`${FX.city[g.city]}：${FX.cityNeed[g.city]}以上で勝ち　振る`,()=>this.roll(),'spinbtn'))}},
+ // ---- ばらまきボンビー：カード合わせ ----
+ scatter:{title:FX.bombi.scatter,
+  init(){const icons=['🍑','🚃','🚢','✈️','💰','🎲','🍙','🗼','⭐','🍀'].slice(0,RULE.cards.pairs);return{cards:shuffle([...icons,...icons]),own:Array(icons.length*2).fill(0),up:[],seen:[],turn:1,me:0,foe:0,inGame:0,msg:'2枚めくって同じ絵をそろえよう'}},
+  flip(i){const g=S.game;if(g.done||g.own[i]||g.up.length>=2||g.up.includes(i))return;g.up.push(i);if(!g.seen.includes(i))g.seen.push(i);snd('card');
+   if(g.up.length===2){const [a,b]=g.up;if(admin())g.cards[b]!==g.cards[a]&&this.swap(g,b,a);
+    if(g.cards[a]===g.cards[b]){g.own[a]=g.own[b]=1;g.me++;g.inGame+=PAY.inGame.scatterPair;g.msg='そろった！'}else g.msg='ちがうカード…「次へ」を押すとボンビーの番'}flush(true)},
+  swap(g,b,a){const j=g.cards.findIndex((c,k)=>k!==a&&k!==b&&!g.own[k]&&c===g.cards[a]);[g.cards[b],g.cards[j]]=[g.cards[j],g.cards[b]]},
+  next(){const g=S.game;if(g.done||g.up.length<2)return;g.up=[];
+   const free=()=>g.cards.map((c,i)=>i).filter(i=>!g.own[i]);let f=free();
+   if(f.length){let pair=null;if(!admin()&&Math.random()<RULE.cards.memory)for(const a of g.seen){const b=g.seen.find(b=>b!==a&&!g.own[a]&&!g.own[b]&&g.cards[a]===g.cards[b]);if(b!==undefined){pair=[a,b];break}}
+    if(!pair){pair=shuffle(f).slice(0,2);if(admin()&&g.cards[pair[0]]===g.cards[pair[1]])pair=null}
+    if(pair){pair.forEach(i=>g.seen.includes(i)||g.seen.push(i));if(g.cards[pair[0]]===g.cards[pair[1]]){g.own[pair[0]]=g.own[pair[1]]=2;g.foe++;g.msg=`ボンビーが${g.cards[pair[0]]}をそろえた`}else g.msg='ボンビーは失敗'}}
+   if(g.turn>=RULE.cards.turns||!free().length)return this.end();g.turn++;flush(true)},
+  end(){const g=S.game;if(g.me<=g.foe)return finishBombi(false);
+   const k=draw(ODDS.bag,'m300'),s=takeSaving(),medal=k[0]==='m'?+k.slice(1):0,item=medal?`メダル${medal}枚`:realCard(k);
+   finish(g.inGame+PAY.scatterBase+medal+s,['勝利！',`福袋：${item}`,`基本配当：${PAY.scatterBase}枚`,`ゲーム中の配当：${g.inGame}枚`,`大当たり貯金：${s}枚`],true)},
+  view(g,b){b.append(note(`ターン ${g.turn}/${RULE.cards.turns}｜あなた ${g.me}組　ボンビー ${g.foe}組`));const grid=el('div','dgrid cards');g.cards.forEach((c,i)=>{const o=g.own[i]||g.up.includes(i),x=btn(o?c:'🎴',()=>this.flip(i),g.own[i]===1?'mine':g.own[i]===2?'foe':o?'open':'');x.disabled=!!o||g.done||g.up.length>=2;grid.append(x)});b.append(grid,note(g.msg));if(!g.done&&g.up.length===2)b.append(btn('次へ',()=>this.next(),'spinbtn'))}},
+ // ---- 一獲千金 ----
+ ikkaku:{title:'💎 一獲千金ゲーム',
+  init:()=>({left:RULE.ikkaku.seconds,pick:null,n:0}),
+  pick(i){const g=S.game;if(g.done)return;g.pick=i;g.n=draw(ODDS.ikkaku,1000);finish(g.n,[`宝箱の中身：${g.n}枚！`],true)},
+  tick(g,dt){g.left-=dt;if(g.left<=0){g.left=0;return this.pick(rnd(RULE.ikkaku.boxes))}const t=$('mdtime');if(t)t.textContent=`残り${Math.ceil(g.left)}秒｜宝箱を1つ選ぼう（時間切れは自動で選択）`},
+  view(g,b){const t=note(g.done?'結果':`残り${Math.ceil(g.left)}秒｜宝箱を1つ選ぼう（時間切れは自動で選択）`);t.id='mdtime';const grid=el('div','dgrid chest');for(let i=0;i<RULE.ikkaku.boxes;i++){const x=btn(g.pick===i?`${g.n}枚`:'🎁',()=>this.pick(i),g.pick===i?'open':'');x.disabled=g.done;grid.append(x)}b.append(t,grid)}}
+};
+function track(label,v,max,text){const w=el('div','mdtrack'),bar=el('div','bar'),i=el('i');i.style.width=Math.min(100,v/max*100)+'%';bar.append(i);w.append(el('span','',label),bar,el('b','',text));return w}
+function startNext(){
+ if(S.game||S.rolling||S.walk||!S.events.length)return;const e=S.events.shift(),G=GAMES[e.t];
+ S.game={...G.init(e),t:e.t,title:G.title,done:false};flush(true);
+ $('mdstage').scrollTop=0;
+}
+function closeGame(){if(!S.game||!S.game.done)return;S.game=null;flush(true)}
+
+// ---- 3D風の描画（斜め上から見下ろす遠近投影）----
+const CAM={y:FRONT+330,z:430,a:.80};
+const ca=Math.cos(CAM.a),sa=Math.sin(CAM.a);
+let view={w:0,h:0,s:1,ox:0,oy:0},coinImg=null;
+const raw=(x,y,z)=>{const dy=CAM.y-y,dz=z-CAM.z,dep=dy*ca-dz*sa,up=dy*sa+dz*ca;return[(x-W/2)/dep,-up/dep,dep]};
+const prj=(x,y,z)=>{const p=raw(x,y,z);return[view.ox+p[0]*view.s,view.oy+p[1]*view.s,p[2]]};
+function fit(cv){
+ const dpr=Math.min(2,window.devicePixelRatio||1),w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return false;
+ if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}
+ cv.getContext('2d').setTransform(dpr,0,0,dpr,0,0);return[w,h];
+}
+function frameView(w,h){ // 台全体が画面に収まる拡大率を求める
+ const pts=[];for(const x of [-12,W+12])pts.push(raw(x,-10,ZU+66),raw(x,FRONT+6,0),raw(x,FRONT+6,-40));
+ const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const s=Math.min(w/(x1-x0),h/(y1-y0));view={w,h,s,ox:w/2-(x0+x1)/2*s,oy:h/2-(y0+y1)/2*s};
+}
+function poly(g,pts,fill,stroke){g.beginPath();pts.forEach((p,i)=>{const q=prj(...p);i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.closePath();g.fillStyle=fill;g.fill();if(stroke){g.strokeStyle=stroke;g.lineWidth=1.5;g.stroke()}}
+const grad=(g,y0,z0,y1,z1,a,b)=>{const p=prj(W/2,y0,z0),q=prj(W/2,y1,z1),r=g.createLinearGradient(0,p[1],0,q[1]+.01);r.addColorStop(0,a);r.addColorStop(1,b);return r};
+function slab(g,y0,y1,z0,z1,top,front){ // 直方体（上面と手前の面）
+ poly(g,[[0,y0,z1],[W,y0,z1],[W,y1,z1],[0,y1,z1]],grad(g,y0,z1,y1,z1,top[0],top[1]));
+ poly(g,[[0,y1,z1],[W,y1,z1],[W,y1,z0],[0,y1,z0]],grad(g,y1,z1,y1,z0,front[0],front[1]));
+}
+function makeCoin(){
+ const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),r=g.createRadialGradient(22,20,4,32,32,34);
+ r.addColorStop(0,'#fff6c4');r.addColorStop(.5,'#eec24a');r.addColorStop(1,'#b17c14');g.fillStyle=r;g.beginPath();g.arc(32,32,31,0,7);g.fill();
+ g.lineWidth=3;g.strokeStyle='#8a6210';g.stroke();g.beginPath();g.arc(32,32,21,0,7);g.strokeStyle='#fff0a8';g.stroke();
+ g.fillStyle='#8a6210';g.font='900 28px Georgia,serif';g.textAlign='center';g.textBaseline='middle';g.fillText('V',32,34);return c;
+}
+const baseZ=c=>c.d===0?ZU:c.d===1?ZP:0;
+function drawCoin(g,c){
+ const z=baseZ(c)+c.z*CT+c.h,p=prj(c.x,c.y,z),rx=R*view.s/p[2];
+ const fy=prj(c.x,c.y+R,z)[1],by=prj(c.x,c.y-R,z)[1];let ry=Math.abs(fy-by)/2;
+ const th=CT*view.s/p[2]*.85;
+ if(c.h>0||c.z===0){const q=prj(c.x,c.y,baseZ(c)),k=1/(1+c.h/90);g.fillStyle=`rgba(0,0,0,${.35*k})`;g.beginPath();g.ellipse(q[0]+2,q[1]+2,rx*k*1.08,ry*k*1.08,0,0,7);g.fill()}
+ let tilt=0;
+ if(c.spin>0){const k=Math.abs(Math.cos(c.spin*13));ry=Math.max(rx*.16,ry+(rx-ry)*(c.h>0?k:0));if(c.h>0)ry*=.35+.65*k;else tilt=Math.sin(c.spin*16)*c.spin*.5}
+ g.save();g.translate(p[0],p[1]);if(tilt)g.rotate(tilt);
+ g.fillStyle='#7d570c';g.beginPath();g.ellipse(0,th,rx,ry,0,0,Math.PI);g.lineTo(-rx,0);g.ellipse(0,0,rx,ry,0,Math.PI,0,true);g.closePath();g.fill();
+ g.drawImage(coinImg,-rx,-ry,rx*2,ry*2);g.restore();
+}
+function paintPusher(){
+ const cv=$('mdfield'),size=fit(cv);if(!size)return;const [w,h]=size,g=cv.getContext('2d');frameView(w,h);coinImg=coinImg||makeCoin();
+ const bg=g.createLinearGradient(0,0,0,h);bg.addColorStop(0,'#2a0f3d');bg.addColorStop(1,'#07040d');g.fillStyle=bg;g.fillRect(0,0,w,h);
+ // 奥の壁
+ poly(g,[[-12,-10,ZU+66],[W+12,-10,ZU+66],[W+12,-10,0],[-12,-10,0]],grad(g,-10,ZU+66,-10,ZU,'#4b1f6e','#170a26'),'#d4af37');
+ // 左右のガードバー：中央ではなく、台の左右端に沿って手前まで伸ばす
+ for(const x of [-8,W-2]){
+  poly(g,[[x,-8,ZU+42],[x+10,-8,ZU+42],[x+10,FRONT,24],[x,FRONT,24]],'#7b3e22','#f2c85b');
+  poly(g,[[x,-8,ZU+42],[x+10,-8,ZU+42],[x+10,-8,ZU+54],[x,-8,ZU+54]],'#e9bd4c','#fff0a0');
+  poly(g,[[x,FRONT,24],[x+10,FRONT,24],[x+10,FRONT,36],[x,FRONT,36]],'#a76a2b','#f2c85b');
+ }
+ // 下段の床
+ poly(g,[[0,YU,0],[W,YU,0],[W,FRONT,0],[0,FRONT,0]],grad(g,YU,0,FRONT,0,'#0b2b2a','#1c6a55'),'#d4af37');
+ const by=(d)=>S.coins.filter(c=>c.d===d&&c.h<=0).sort((a,b)=>a.z-b.z||a.y-b.y);
+ // 下段押し板 → その上のメダル
+ slab(g,YU-6,pl,0,ZP,['#27445f','#6fa3cf'],['#d7e6f5','#47657f']);
+ poly(g,[[0,pl-5,ZP],[W,pl-5,ZP],[W,pl,ZP],[0,pl,ZP]],'#ffe07a');
+ by(1).forEach(c=>drawCoin(g,c));
+ // 上段の台と押し板
+ slab(g,0,YU,ZP+3,ZU,['#3a1320','#8e2b3d'],['#e5c65c','#7a5510']);
+ slab(g,-4,pu,ZU,ZU+20,['#30465c','#8fb4d6'],['#e8f2fb','#58728a']);
+ poly(g,[[0,pu-4,ZU+20],[W,pu-4,ZU+20],[W,pu,ZU+20],[0,pu,ZU+20]],'#ffe07a');
+ by(0).forEach(c=>drawCoin(g,c));
+ by(2).forEach(c=>drawCoin(g,c));
+ S.coins.filter(c=>c.h>0).sort((a,b)=>baseZ(a)+a.h-baseZ(b)-b.h).forEach(c=>drawCoin(g,c));
+ // 発射台（位置調整の部品と連動）
+ const mz=ZU+58,mouth=prj(aim,pu+18,mz);
+ poly(g,[[aim-17,-8,mz+16],[aim+17,-8,mz+16],[aim+9,pu+12,mz],[aim-9,pu+12,mz]],'#d63b45','#ffe07a');
+ g.fillStyle='#1b0508';g.beginPath();g.ellipse(mouth[0],mouth[1],9*view.s/mouth[2],3.5*view.s/mouth[2],0,0,7);g.fill();
+ g.setLineDash([3,5]);g.strokeStyle='#fff6';g.beginPath();let q=prj(aim,pu+22,mz);g.moveTo(q[0],q[1]);q=prj(aim,pu+30,ZU);g.lineTo(q[0],q[1]);g.stroke();g.setLineDash([]);
+ // 左右の払い出しランプ（左右のガードバーとは別パーツ）
+ const on=S.queue>0;for(const x of [-12,W+2]){poly(g,[[x,60,ZU+60],[x+10,60,ZU+60],[x+10,230,66],[x,230,66]],on?(Math.sin(pt*14)>0?'#fff2a0':'#ff9d2e'):'#5b4a1c','#e5c65c')}
+ // 手前の払い出し口
+ poly(g,[[0,FRONT,0],[W,FRONT,0],[W,FRONT+6,-40],[0,FRONT+6,-40]],'#050307','#e5c65c');
+ for(const f of falling){const p=prj(f.x,FRONT+4,-f.t*70),r=R*view.s/p[2];g.globalAlpha=Math.max(0,1-f.t*1.5);g.drawImage(coinImg,p[0]-r,p[1]-r*.5,r*2,r*(1+Math.sin(f.t*20)*.5));g.globalAlpha=1}
+ const lab=prj(W/2,FRONT+5,-22);g.fillStyle='#ffe07a';g.font='bold 12px sans-serif';g.textAlign='center';g.fillText('▼ 払い出し口（ここに落ちたら獲得）▼',lab[0],lab[1]);
+ g.textAlign='left';g.font='bold 11px sans-serif';g.fillStyle='#fff';g.fillText(`所持 ${S.medals.toLocaleString()}　待ち ${S.queue.toLocaleString()}`,6,13);
+}
+
+// ---- 上画面：マップ（斜め見下ろし。列車がマス目を進む）----
+const TILE={property:['#2f9e55','物件'],card:['#e8b21e','カード'],medal:['#2a7de0','お金'],saving:['#d4631f','貯金'],ball:['#8b55d9','ボール'],bombi:['#4a3354','ボンビー'],slot:['#d93b7c','スロット'],real:['#119c9c','リアル']};
+const PTS=(()=>{const a=[],C=8,Rw=9;for(let i=0;i<C;i++)a.push([i,0]);for(let j=1;j<Rw;j++)a.push([C-1,j]);for(let i=C-2;i>=0;i--)a.push([i,Rw-1]);for(let j=Rw-2;j>0;j--)a.push([0,j]);
+ return a.map(([i,j],n)=>[i*86+Math.sin(n*1.7)*13,j*86+Math.cos(n*2.3)*13])})();
+let cam=null,money={t:0,n:0},drops=[];
+function moneyFx(n){money={t:1.8,n};drops=Array.from({length:Math.min(26,6+n/5)},(_,i)=>({d:i*.045,x:Math.random()}))}
+function trainAt(){ // 移動中はマスの間を跳ねながら進む
+ const w=S.walk,p=PTS[S.pos];if(!w)return[p[0],p[1],0];
+ const k=Math.min(1,w.t/stepTime(w)),q=PTS[(S.pos+1)%BOARD.length];return[p[0]+(q[0]-p[0])*k,p[1]+(q[1]-p[1])*k,Math.sin(k*Math.PI)*16];
+}
+function rr(g,x,y,w,h,r,fill){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();g.fillStyle=fill;g.fill()}
+function paintBoard(dt){
+ const cv=$('mdboard'),size=fit(cv);if(!size)return;const [w,h]=size,g=cv.getContext('2d'),T=performance.now()/1000;
+ const tr=trainAt(),zoom=Math.max(.7,Math.min(1.25,w/370)),SY=.74;
+ if(!cam)cam=[tr[0],tr[1]];const k=Math.min(1,(dt||.016)*6);cam[0]+=(tr[0]-cam[0])*k;cam[1]+=(tr[1]-cam[1])*k;
+ const sx=x=>(x-cam[0])*zoom+w/2,sy=y=>(y-cam[1])*zoom*SY+h*.43;
+ const sea=g.createLinearGradient(0,0,0,h);sea.addColorStop(0,'#58b7e8');sea.addColorStop(1,'#1c6fb0');g.fillStyle=sea;g.fillRect(0,0,w,h);
+ // 陸地と景色
+ for(const [pad,col] of [[74,'#d9c27a'],[62,'#6dbb52']]){rr(g,sx(-pad),sy(-pad),(602+pad*2)*zoom,(688+pad*2)*zoom*SY,70*zoom,col)}
+ g.textAlign='center';g.textBaseline='middle';g.font=`${34*zoom}px sans-serif`;
+ ['🏔️','🌲','🏯','🌸','⛩️','🌲','🗻','🏡','🌾','🌲','🏰','🌳','♨️','🌸'].forEach((e,i)=>g.fillText(e,sx(115+(i%4)*124+(i%3)*14),sy(110+(i/4|0)*150+(i%2)*40)));
+ // 線路
+ g.lineJoin='round';for(const [lw,col,dash] of [[20,'#7a5a3a',[]],[12,'#e9d7ac',[]],[12,'#7a5a3a',[4,10]]]){g.beginPath();PTS.forEach((p,i)=>i?g.lineTo(sx(p[0]),sy(p[1])):g.moveTo(sx(p[0]),sy(p[1])));g.closePath();g.lineWidth=lw*zoom;g.strokeStyle=col;g.setLineDash(dash);g.stroke()}g.setLineDash([]);
+ const order=PTS.map((p,i)=>i).sort((a,b)=>PTS[a][1]-PTS[b][1]),s=62*zoom,sh=48*zoom;
+ for(const i of order){const x=sx(PTS[i][0]),y=sy(PTS[i][1]),t=BOARD[i],[col,label]=TILE[t],goal=i===S.dest;if(x<-s||x>w+s||y<-s||y>h+s)continue;
+  rr(g,x-s/2,y-sh/2+7*zoom,s,sh,12*zoom,'#0007');rr(g,x-s/2,y-sh/2+5*zoom,s,sh,12*zoom,'#2b2118');
+  rr(g,x-s/2,y-sh/2,s,sh,12*zoom,goal?`hsl(${(T*160)%360},90%,60%)`:'#fff');rr(g,x-s/2+3,y-sh/2+3,s-6,sh-6,10*zoom,col);
+  g.fillStyle='#fff';g.font=`${19*zoom}px sans-serif`;g.fillText(FX.station[t][0],x,y-9*zoom);g.font=`bold ${11*zoom}px sans-serif`;g.fillText(label,x,y+10*zoom);
+  g.font=`bold ${10*zoom}px sans-serif`;g.lineWidth=3;g.strokeStyle='#000a';g.strokeText(NAMES[i],x,y+sh/2+12*zoom);g.fillText(NAMES[i],x,y+sh/2+12*zoom);
+  if(goal){const fy=y-sh/2-18*zoom-Math.abs(Math.sin(T*4))*7;g.font=`${30*zoom}px sans-serif`;g.fillText('🚩',x+6,fy);g.font=`900 ${12*zoom}px sans-serif`;g.strokeText('目的地',x,fy-22*zoom);g.fillStyle='#ffe45a';g.fillText('目的地',x,fy-22*zoom)}
+ }
+ // 列車とキャラクター
+ const tx=sx(tr[0]),ty=sy(tr[1])-14*zoom;g.fillStyle='#0006';g.beginPath();g.ellipse(tx,ty+18*zoom,22*zoom,7*zoom,0,0,7);g.fill();
+ const nx=PTS[(S.pos+1)%BOARD.length][0]>=PTS[S.pos][0];g.save();g.translate(tx,ty-tr[2]*zoom);g.scale(nx?-1:1,1);g.font=`${38*zoom}px sans-serif`;g.fillStyle='#fff';g.fillText('🚂',0,0);g.restore();
+ g.font=`${24*zoom}px sans-serif`;g.fillText('🧒',tx+(nx?-14:14)*zoom,ty-26*zoom-tr[2]*zoom);
+ // 目的地が画面外のときは方向を矢印で表示
+ const gx=sx(PTS[S.dest][0]),gy=sy(PTS[S.dest][1]);
+ if(gx<0||gx>w||gy<40||gy>h){const a=Math.atan2(gy-h/2,gx-w/2),ax=w/2+Math.cos(a)*Math.min(w/2-30,150),ay=h/2+Math.sin(a)*Math.min(h/2-58,110);g.save();g.translate(ax,ay);g.rotate(a);g.fillStyle='#ffe45a';g.strokeStyle='#7a1200';g.lineWidth=2;g.beginPath();g.moveTo(18,0);g.lineTo(-8,-12);g.lineTo(-8,12);g.closePath();g.fill();g.stroke();g.restore()}
+ // 全体図
+ const mm=.1,mx=7,my=h-84;if(h>260){rr(g,mx-3,my-3,67,76,6,'#0008');PTS.forEach((p,i)=>{g.fillStyle=i===S.pos?'#fff':i===S.dest?'#ff3b30':TILE[BOARD[i]][0];const r=i===S.pos||i===S.dest?3.6:2.3;g.beginPath();g.arc(mx+p[0]*mm,my+p[1]*mm,r,0,7);g.fill()})}
+ // サイコロ
+ if(S.rolling){const k=Math.min(1,S.rolling.t*1000/FX.rollMs),ds=S.rolling.dice,show=k>.7,n=Math.min(ds.length,6),sz=Math.min(54,(w-30)/n-10);
+  ds.slice(0,n).forEach((v,i)=>{const x=w/2+(i-(n-1)/2)*(sz+10),y=h*.4-Math.abs(Math.sin(k*11+i))*(1-k)*60;g.save();g.translate(x,y);g.rotate(show?0:T*9+i);rr(g,-sz/2,-sz/2+5,sz,sz,10,'#8d8578');rr(g,-sz/2,-sz/2,sz,sz,10,'#fffaf0');const val=show?v:1+rnd(6);g.fillStyle=val===1?'#d3212d':'#18202a';
+   for(const [px,py] of [[[0,0]],[[-1,-1],[1,1]],[[-1,-1],[0,0],[1,1]],[[-1,-1],[1,-1],[-1,1],[1,1]],[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]][val-1]){g.beginPath();g.arc(px*sz*.25,py*sz*.25,sz*(val===1?.14:.09),0,7);g.fill()}g.restore()});
+  if(show)banner(g,w/2,h*.4+sz,`${S.rolling.total}マス進む！`)}
+ if(S.walk)banner(g,w/2,h>260?34:46,`のこり ${S.walk.left} マス`);
+ // お金マス：右の専用バーからお金が出る
+ const bx=w-24,bt=54,bh=h-132,active=money.t>0;money.t=Math.max(0,money.t-(dt||0));
+ rr(g,bx-4,bt-4,24,bh+8,10,'#3a2606');rr(g,bx,bt,16,bh,7,'#140d02');
+ const fill=active?Math.min(1,(1.8-money.t)*2.5):0;if(fill)rr(g,bx,bt+bh*(1-fill),16,bh*fill,7,Math.sin(T*18)>0?'#fff08a':'#ffb224');
+ g.font='16px sans-serif';g.fillText('💰',bx+8,bt-14);
+ if(active){const el_=1.8-money.t;for(const d of drops){const q=(el_-d.d)/.75;if(q<0||q>1)continue;const x=bx+8-q*(30+d.x*90),y=bt+bh*.25+q*q*(h-bt-bh*.25+20)-Math.sin(q*3.1)*40;g.fillStyle='#ffd23a';g.strokeStyle='#7a5710';g.lineWidth=2;g.beginPath();g.ellipse(x,y,9,9*Math.abs(Math.cos(q*14+d.x*6))+1.5,0,0,7);g.fill();g.stroke()}
+  banner(g,w/2,h*.2+(S.walk?20:0),`💰 +${money.n}枚`)}
+}
+function banner(g,x,y,t){g.font='900 18px sans-serif';g.textAlign='center';const tw=g.measureText(t).width+26;rr(g,x-tw/2,y-16,tw,32,16,'#101828e0');g.fillStyle='#ffe45a';g.fillText(t,x,y+1)}
+
+// ---- 画面更新・進行・保存 ----
+let saveT=0,showT=0,shown=0,acc=0,last=0;
+function hud(){
+ const set=(id,v)=>{const e=$(id);if(e.textContent!==v)e.textContent=v};
+ set('md_medals',S.medals.toLocaleString());set('md_queue',S.queue.toLocaleString());set('md_balls',S.balls.toLocaleString());set('md_saving',S.saving.toLocaleString());set('md_chips',balance.toLocaleString());
+ $('md_gauge').style.width=S.gauge/RULE.gaugeMax*100+'%';set('md_gaugetxt',`${S.gauge}/${RULE.gaugeMax}`);
+ const L=BOARD.length;set('mdwhere',`📍${NAMES[S.pos]} → 🚩${NAMES[S.dest]} あと${(S.dest-S.pos+L)%L}　🏠${S.props.length}/${RULE.propertyNeed}`);
+ $('mdthrow').disabled=busy()||S.balls<1;$('mdinsert').disabled=S.medals<1;$('mdbuy').disabled=S.medals<RULE.ballPrice;
+ $('mdbombi').hidden=!S.bombiCard;$('mdbombi').disabled=busy();
+}
+function renderInfo(){
+ const b=S.boost,bs=[b.fuel&&`給油 +${b.fuel*PAY.fuel}マス`,b.sonic&&`音速 ×${2**b.sonic}`,b.power&&`サイコロ +${b.power*PAY.powerDice}個`].filter(Boolean);
+ $('mdboost').textContent=`所有物件：${S.props.map(k=>`${FX.prop[k]}(${PAY.property[k]})`).join('・')||'なし'}\n次の効果：${bs.join('、')||'なし'}\n次のボンビー：${FX.bombi[S.bombiType]}\n桃ゲージ：次の段まであと${RULE.gaugeMedals-S.gaugeCount}枚`;
+ $('mdlog').textContent=S.log.join('\n');$('mdsound').textContent=sndOn?'🔊 音オン':'🔇 音オフ';
+}
+function renderGame(){
+ const b=box(),g=S.game;b.textContent='';$('mdstage').hidden=!g;if(!g)return;
+ b.append(el('h3','',g.title));GAMES[g.t].view(g,b);
+ if(g.done){const r=el('div','msg'+(g.result.win?' win':''));r.id='mdresult';g.result.lines.forEach(l=>r.append(el('div','',l)));const c=btn('閉じて次へ',closeGame,'spinbtn');c.id='mdclose';b.append(r,c);
+  if($('mdstage').scrollHeight>$('mdstage').clientHeight)$('mdstage').scrollTop=$('mdstage').scrollHeight}
+}
+// 状態が変わったら呼ぶ（保存まで一括なので二重加算しない）
+function flush(now){hud();renderInfo();renderGame();if(now)save();if(!S.game&&S.events.length&&!S.rolling&&!S.walk)startNext()}
+function frame(dt){
+ if(S.rolling){S.rolling.t+=dt;if(S.rolling.t*1000>=FX.rollMs+500){S.walk={left:S.rolling.total,total:S.rolling.total,t:0};S.rolling=null;flush(true)}}
+ else if(S.walk){const w=S.walk;w.t+=dt;if(w.t>=stepTime(w)){w.t=0;stepWalk();snd('tick');flush(!S.walk)}}
+ const g=S.game;if(g&&!g.done&&GAMES[g.t].tick)GAMES[g.t].tick(g,dt);
+ moveAim(dt);step(dt);
+}
+const active=()=>$('medal').classList.contains('on');
+function loop(now){
+ requestAnimationFrame(loop);const dt=Math.min(.1,(now-last)/1000||0);last=now;
+ if(!loaded||document.hidden||!active())return;
+ acc+=dt;let n=0;while(acc>=1/60&&n<4){frame(1/60);acc-=1/60;n++}if(n===4)acc=0;
+ paintBoard(dt);paintPusher();hud();saveT+=dt;if(saveT>1){saveT=0;save()}
+ showT+=dt;if(showT>3){showT=0;if(shown!==S.medals){shown=S.medals;show()}}
+}
+const r1=v=>Math.round(v*10)/10;
+function dump(){return{...S,coins:S.coins.map(c=>[r1(c.x),r1(c.y),c.z,r1(c.h),c.d])}}
+function load(d){
+ const base=fresh();
+ if(d&&typeof d==='object'&&Array.isArray(d.coins)){
+  const num=(v,def)=>Number.isFinite(v)&&v>=0?Math.floor(v):def;
+  S={...base,...d,boost:{...base.boost,...d.boost},stat:{...base.stat,...d.stat}};
+  for(const k of ['medals','queue','balls','saving','gauge','gaugeCount'])S[k]=num(d[k],base[k]);
+  S.pos=num(d.pos,0)%BOARD.length;S.dest=num(d.dest,12)%BOARD.length;if(!FX.bombi[S.bombiType])S.bombiType='road';
+  S.props=(Array.isArray(d.props)?d.props:[]).filter(k=>PAY.property[k]);S.events=(Array.isArray(d.events)?d.events:[]).filter(e=>e&&GAMES[e.t]);
+  if(!S.game||!GAMES[S.game.t])S.game=null;if(!S.walk||!(S.walk.left>0))S.walk=null;
+  const old=d.coins.filter(c=>Array.isArray(c)&&c.slice(0,4).every(Number.isFinite));
+  if(old.every(c=>c.length>=5))S.coins=old.map(c=>({...mk(c[0],c[1],c[4],c[2]),h:c[3]}));
+  else{ // 前の版（1段のフィールド）の保存：メダルの枚数を変えずに2段の台へ並べ直す
+   const a=layout();S.coins=a.slice(0,old.length);S.queue+=Math.max(0,old.length-a.length)}
+ }else S=base;
+ falling=[];cam=null;money.t=0;$('mdmsg').textContent=S.log[0]||'サイコロを振って出発しよう';flush();
+}
+function reset(){load(null)}
+// ---- 操作：発射位置（ドラッグ／長押し）とタップ発射 ----
+let holdDir=0,dragId=null,lastShot=0;
+function setAim(x){aim=Math.max(R,Math.min(W-R,x));const k=(aim-R)/(W-D);$('mdknob').style.left=`calc(${k*100}% - ${k*56}px)`;$('mdrail').setAttribute('aria-valuenow',Math.round(k*100))}
+function moveAim(dt){if(holdDir)setAim(aim+holdDir*150*dt)}
+const railAim=e=>{const r=$('mdrail').getBoundingClientRect();setAim(R+(e.clientX-r.left-28)/(r.width-56)*(W-D))};
+const rail=$('mdrail');
+rail.addEventListener('pointerdown',e=>{e.preventDefault();dragId=e.pointerId;try{rail.setPointerCapture(e.pointerId)}catch(x){}rail.classList.add('drag');railAim(e)});
+rail.addEventListener('pointermove',e=>{if(e.pointerId===dragId)railAim(e)});
+['pointerup','pointercancel','lostpointercapture'].forEach(n=>rail.addEventListener(n,e=>{if(e.pointerId===dragId){dragId=null;rail.classList.remove('drag')}}));
+rail.addEventListener('keydown',e=>{const d=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0;if(d){e.preventDefault();setAim(aim+d*10)}});
+for(const [id,d] of [['mdleft',-1],['mdright',1]]){const b=$(id);
+ b.addEventListener('pointerdown',e=>{e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(x){}holdDir=d;setAim(aim+d*4)});
+ ['pointerup','pointercancel','lostpointercapture'].forEach(n=>b.addEventListener(n,()=>{if(holdDir===d)holdDir=0}));
+ b.addEventListener('click',e=>{if(e.detail===0)setAim(aim+d*12)});
+}
+window.addEventListener('blur',()=>{holdDir=0;dragId=null});
+document.addEventListener('visibilitychange',()=>{holdDir=0;dragId=null});
+function shoot(){const t=performance.now();if(t-lastShot<110)return;lastShot=t;insert();hud()}
+$('mdfield').addEventListener('pointerdown',e=>{e.preventDefault();shoot()});
+$('mdinsert').onclick=shoot;
+$('medal').addEventListener('contextmenu',e=>{if(e.target.tagName!=='INPUT')e.preventDefault()});
+$('mdthrow').onclick=throwBall;$('mdbuy').onclick=buyBall;$('mdbombi').onclick=useBombiCard;
+$('mdtomedal').onclick=()=>exchange(true,$('mdex').value);$('mdtochip').onclick=()=>exchange(false,$('mdex').value);
+$('mdexall').onclick=()=>{if(S.medals)exchange(false,S.medals)};
+$('mdopen').onclick=()=>{$('mdmenu').hidden=false;renderInfo()};$('mdshut').onclick=()=>{$('mdmenu').hidden=true};
+$('mdsound').onclick=()=>{$('sndbtn').click();renderInfo()};
+$('mdexit').onclick=()=>{$('mdmenu').hidden=true;document.querySelector('nav [data-tab="coin"]').click()};
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{const on=b.dataset.tab==='medal';document.body.classList.toggle('mdopen',on);holdDir=0;if(on){flush();setAim(aim);paintBoard();paintPusher()}}));
+requestAnimationFrame(loop);
+
+return {RULE,ODDS,PAY,FX,BOARD,draw,get S(){return S},set S(v){S=v},fresh,award,onFall,throwBall,move,stationEvent,realCard,prize,addProperty,giveBombiCard,useBombiCard,startBombi,exchange,buyBall,step,frame,insert,stepWalk,setAim,get aim(){return aim},get pushers(){return[pu,pl]},DIM:{W,YU,FRONT},GAMES,startNext,flush,load,dump,reset,medals:()=>S?S.medals:0,busy};
+})();
 load();renderPets();showLife();startRanking();
 </script></body></html>
